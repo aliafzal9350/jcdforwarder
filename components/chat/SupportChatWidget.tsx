@@ -373,7 +373,9 @@ export function SupportChatWidget() {
                     NVOCC Verified
                   </span>
                 </div>
-                <p className="text-xs text-blue-200/80">Shenzhen Jiechengda Int'l Freight Forwarding</p>
+                <p className="text-xs text-blue-200/80">
+                  {locale === "zh" ? "自动助手 · 人工客服请联系 WhatsApp" : "Automated assistant · WhatsApp for a person"}
+                </p>
               </div>
             </div>
 

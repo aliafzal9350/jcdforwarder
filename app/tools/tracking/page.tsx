@@ -32,7 +32,7 @@ interface ShipmentData {
   trackingNumber: string;
   carrier: string;
   status: "In Transit" | "Delivered" | "Customs Clearance" | "Out for Delivery" | "Departed Hub";
-  type: "Sample Consignment" | "Air DDP Freight Line" | "Express Courier";
+  type: "Air DDP Freight Line" | "Express Courier";
   origin: string;
   destination: string;
   shipDate: string;
@@ -198,49 +198,9 @@ export default function TrackingPage() {
     if (!cleanQuery) return;
 
     setHasSearched(true);
-    if (SAMPLE_DATABASE[cleanQuery]) {
-      setShipment(SAMPLE_DATABASE[cleanQuery]);
-    } else {
-      // Auto identify carrier type for friendly feedback
-      let detectedCarrier = carrier !== "auto" ? carrier : "International Freight Line";
-      if (carrier === "auto") {
-        if (cleanQuery.startsWith("1Z")) detectedCarrier = "UPS Express";
-        else if (cleanQuery.length === 12 && /^\d+$/.test(cleanQuery)) detectedCarrier = "FedEx Priority";
-        else if (cleanQuery.length === 10 && /^\d+$/.test(cleanQuery)) detectedCarrier = "DHL Express";
-        else if (cleanQuery.startsWith("JCD")) detectedCarrier = "JCD Dedicated Air/Sea Line";
-      }
-
-      setShipment({
-        trackingNumber: cleanQuery,
-        carrier: detectedCarrier,
-        status: "In Transit",
-        type: "Sample Consignment",
-        origin: "Shenzhen / Guangzhou Gateway, China",
-        destination: "Destination Country Hub",
-        shipDate: "Registered in Dispatch System",
-        estDelivery: "Calculated upon flight/vessel departure",
-        serviceTier: "Air Freight DDP / Ocean Freight",
-        weight: "Recorded at Warehouse",
-        pieces: 1,
-        events: [
-          {
-            timestamp: new Date().toISOString().replace("T", " ").substring(0, 16) + " GMT+8",
-            location: "Shenzhen Airport Logistics Center",
-            status: "Waybill Registered & Ready for Loading",
-            description: "Customs declaration assigned. Ready for next scheduled flight or container departure.",
-            completed: true,
-            current: true,
-          },
-          {
-            timestamp: "Origin Inspection",
-            location: "JCD Shenzhen Facility",
-            status: "Cargo Handed to Forwarder",
-            description: "Boxes verified, labeled, and placed in dispatch queue.",
-            completed: true,
-          },
-        ],
-      });
-    }
+    // Only the demo shipments exist here; anything else gets the "not found" card with carrier and WhatsApp links,
+    // never an invented status.
+    setShipment(SAMPLE_DATABASE[cleanQuery] ?? null);
   };
 
   const handlePreset = (num: string) => {
@@ -279,7 +239,7 @@ export default function TrackingPage() {
               Track Your Cargo &amp; Express Shipments
             </h1>
             <p className="text-sm sm:text-base text-slate-300 leading-relaxed">
-              Enter your tracking code or waybill number to see live updates from factory pickup in China all the way to final delivery at your door.
+              Enter your tracking code or waybill number to open it on the carrier&apos;s own tracking page, or send it to our Shenzhen dispatch team for a status update on WhatsApp.
             </p>
           </div>
 
@@ -330,7 +290,7 @@ export default function TrackingPage() {
 
               {/* Demo Pre-sets */}
               <div className="pt-2 flex flex-wrap items-center gap-2 text-xs text-slate-500 dark:text-slate-400">
-                <span className="font-semibold">Try sample shipments:</span>
+                <span className="font-semibold">See a demo with sample shipments:</span>
                 <button
                   type="button"
                   onClick={() => handlePreset("JCD-8849201")}
@@ -362,6 +322,13 @@ export default function TrackingPage() {
       <section className="py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {shipment ? (
           <div className="space-y-6">
+            <div className="flex items-start gap-2 p-4 rounded-xl bg-amber-50 dark:bg-amber-950/30 border border-amber-200 dark:border-amber-900/50 text-xs text-amber-800 dark:text-amber-300">
+              <AlertCircle className="h-4 w-4 shrink-0 mt-0.5" />
+              <p>
+                <strong>Sample shipment.</strong> This is a demo showing how a tracking timeline looks. It is not a real cargo record.
+              </p>
+            </div>
+
             {/* Header Status Card */}
             <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-sm">
               <div className="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-slate-100 dark:border-slate-800">
@@ -503,11 +470,31 @@ export default function TrackingPage() {
           <div className="text-center py-16 bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-8">
             <AlertCircle className="h-10 w-10 text-amber-500 mx-auto mb-3" />
             <h3 className="text-base font-bold text-slate-900 dark:text-white">
-              No Tracking Records Found for &quot;{query}&quot;
+              &quot;{query.trim().toUpperCase()}&quot; isn&apos;t in our online tracker
             </h3>
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-1 max-w-md mx-auto">
-              Please double check the tracking number. If your cargo was picked up today in China, the first tracking scan usually takes 2 to 4 hours to appear in the system.
+              Live JCD shipment records aren&apos;t available on this page yet. Open the number on the carrier&apos;s tracking page, or send it to our dispatch team and we&apos;ll check warehouse, customs and airline or vessel status for you.
             </p>
+            <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
+              <a
+                href={getDirectCarrierUrl(query.trim().toUpperCase(), carrier)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+              >
+                <span>Track on Carrier Website</span>
+                <ExternalLink className="h-3.5 w-3.5 text-slate-400" />
+              </a>
+              <a
+                href={getWhatsAppUrl(`Hello JCD Dispatch, I am requesting a status update for tracking number ${query.trim().toUpperCase()}`)}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs shadow-md transition-colors"
+              >
+                <MessageCircle className="h-4 w-4" />
+                <span>Ask Dispatch on WhatsApp</span>
+              </a>
+            </div>
           </div>
         ) : (
           <div className="space-y-8">

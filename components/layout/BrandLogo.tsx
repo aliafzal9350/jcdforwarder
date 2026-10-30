@@ -60,7 +60,7 @@ export function BrandLogo({
           )}
         >
           {locale === "zh"
-            ? "深圳市捷成达国际货运代理有限公司"
+            ? "深圳市捷诚达国际货运代理有限公司"
             : "Shenzhen Jiechengda Int'l Freight Forwarding Co., Ltd."}
         </span>
       )}

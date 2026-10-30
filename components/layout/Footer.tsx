@@ -8,6 +8,7 @@ import { TARGET_ROUTES } from "@/data/routes";
 import { useQuoteModal } from "@/components/quote/QuoteModalContext";
 import { useLanguage } from "@/context/LanguageContext";
 import { BrandLogo } from "@/components/layout/BrandLogo";
+import { PrivacySettingsLink } from "@/components/layout/PrivacySettingsLink";
 import {
   ShieldCheck,
   MapPin,
@@ -147,15 +148,6 @@ export function Footer() {
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-pink-950/60 text-pink-400 hover:bg-pink-900/60 border border-pink-800/60 text-xs font-semibold transition-colors"
                 >
                   <ExternalLink className="h-3.5 w-3.5" /> Instagram
-                </a>
-
-                <a
-                  href="https://www.tiktok.com/@alibaba.com_buyercentral?spm=a2700.shop_index.0.0.16963ecfX0Jn1W&file=@alibaba.com_buyercentral"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-900 text-slate-300 hover:bg-slate-800 border border-slate-700 text-xs font-semibold transition-colors"
-                >
-                  <ExternalLink className="h-3.5 w-3.5" /> TikTok
                 </a>
 
                 <a
@@ -387,6 +379,14 @@ export function Footer() {
             >
               {t("footer.customsCompliance")}
             </a>
+            <span>•</span>
+            <Link href="/privacy-policy" className="hover:text-white transition-colors">
+              {t("footer.privacyPolicy")}
+            </Link>
+            <span>•</span>
+            <PrivacySettingsLink className="hover:text-white transition-colors cursor-pointer">
+              {t("footer.cookieSettings")}
+            </PrivacySettingsLink>
           </div>
         </div>
       </div>

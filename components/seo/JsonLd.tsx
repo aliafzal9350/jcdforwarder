@@ -65,7 +65,6 @@ export function createOrganizationSchema() {
       SITE_CONFIG.socials.linkedin,
       SITE_CONFIG.socials.facebook,
       SITE_CONFIG.socials.instagram,
-      SITE_CONFIG.socials.tiktok,
     ],
   };
 }

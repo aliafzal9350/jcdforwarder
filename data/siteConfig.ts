@@ -47,7 +47,6 @@ export interface SocialLinks {
   facebook: string;
   linkedin: string;
   whatsapp: string;
-  tiktok: string;
   alibabaTrustPass: string;
 }
 
@@ -83,7 +82,7 @@ export const SITE_CONFIG: SiteConfig = {
 
   credentials: {
     legalNameEn: 'Shenzhen Jiechengda International Freight Forwarding Co., Ltd.',
-    legalNameZh: '深圳市捷成达国际货运代理有限公司',
+    legalNameZh: '深圳市捷诚达国际货运代理有限公司',
     tradingBrands: ['JCD Forwarder', 'JCD International DDP Freight Forwarding', 'JCD Logistics'],
     nvoccLicenseNumber: 'GD20240307220907',
     licensingBody: 'Guangdong Provincial Department of Transportation / Shenzhen Municipal Transportation Bureau',
@@ -97,7 +96,7 @@ export const SITE_CONFIG: SiteConfig = {
   facility: {
     hqAddressEn:
       "Building C (Entire Building), No. 40 Yuesheng 2nd Road, South Industrial Area, Xinhe Community, Fuhai Street, Bao'an District, Shenzhen, China",
-    hqAddressZh: '中国广东省深圳市宝安区福海街道新和社区南部工业区跃胜二路40号C栋整栋',
+    hqAddressZh: '中国广东省深圳市宝安区福海街道新和社区工业南悦盛二路40号C栋整栋',
     city: 'Shenzhen',
     district: "Bao'an District",
     province: 'Guangdong',
@@ -132,7 +131,6 @@ export const SITE_CONFIG: SiteConfig = {
     facebook: 'https://www.facebook.com/JCDForwarder',
     linkedin: 'https://www.linkedin.com/company/jcdforwarder/',
     whatsapp: 'https://api.whatsapp.com/send/?phone=%2B8613724246674',
-    tiktok: 'https://www.tiktok.com/@alibaba.com_buyercentral',
     alibabaTrustPass: 'https://jiechengda.en.alibaba.com/',
   },
 

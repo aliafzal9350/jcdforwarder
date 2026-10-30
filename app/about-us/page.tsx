@@ -99,7 +99,7 @@ export default function AboutUsPage() {
             </h1>
 
             <p className="text-base sm:text-lg text-slate-300 leading-relaxed">
-              Shenzhen Jiechengda International Freight Forwarding Co., Ltd. (深圳市捷成达国际货运代理有限公司) delivers reliable, transparent, and legally compliant international freight forwarding from China&apos;s primary industrial clusters to 44 global destinations.
+              Shenzhen Jiechengda International Freight Forwarding Co., Ltd. (深圳市捷诚达国际货运代理有限公司) delivers reliable, transparent, and legally compliant international freight forwarding from China&apos;s primary industrial clusters to 44 global destinations.
             </p>
 
             <div className="flex flex-wrap items-center gap-4 pt-2">

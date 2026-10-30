@@ -602,7 +602,7 @@ export default function HomePage() {
               </h2>
 
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Established on April 07, 2015, Shenzhen Jiechengda (深圳市捷成达国际货运代理有限公司) has grown into an authoritative Chinese supply chain and freight forwarding enterprise. Holding official NVOCC registration <strong>GD20240307220907</strong>, our team manages end-to-end freight logistics for cross-border e-commerce sellers and global importers.
+                Established on April 07, 2015, Shenzhen Jiechengda (深圳市捷诚达国际货运代理有限公司) has grown into an authoritative Chinese supply chain and freight forwarding enterprise. Holding official NVOCC registration <strong>GD20240307220907</strong>, our team manages end-to-end freight logistics for cross-border e-commerce sellers and global importers.
               </p>
 
               <div className="space-y-2.5 text-xs text-slate-700 dark:text-slate-300">

@@ -119,7 +119,7 @@ export const en = {
     launchWizard: "Launch Quote Wizard",
     whatsappDispatch: "WhatsApp Dispatch",
     companyDesc:
-      "Shenzhen Jiechengda International Freight Forwarding Co., Ltd. (深圳市捷成达国际货运代理有限公司) is a premier Chinese freight forwarding enterprise holding verified NVOCC license GD20240307220907, providing seamless door-to-door DDP logistics, Amazon FBA prep, ocean FCL/LCL consolidation, and air charters.",
+      "Shenzhen Jiechengda International Freight Forwarding Co., Ltd. (深圳市捷诚达国际货运代理有限公司) is a premier Chinese freight forwarding enterprise holding verified NVOCC license GD20240307220907, providing seamless door-to-door DDP logistics, Amazon FBA prep, ocean FCL/LCL consolidation, and air charters.",
     nvoccLicense: "NVOCC License:",
     alibabaVerified: "Alibaba Verified:",
     ratingReviews: "4.7 / 5.0 Rating (48 Verified Reviews)",
@@ -138,6 +138,8 @@ export const en = {
     licenseFiling: "NVOCC License Filing:",
     registeredIn: "Registered in Shenzhen, Guangdong, China.",
     customsCompliance: "Customs Compliance",
+    privacyPolicy: "Privacy Policy",
+    cookieSettings: "Privacy and cookie settings",
     alibabaStore: "Alibaba Store",
   },
 } as const;

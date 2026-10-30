@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist_Mono, Inter } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
@@ -11,6 +12,7 @@ import { Footer } from "@/components/layout/Footer";
 import { SupportChatWidget } from "@/components/chat/SupportChatWidgetLazy";
 import { ActivityToast } from "@/components/activity/ActivityToastLazy";
 import { JsonLd, createOrganizationSchema, createWebsiteSchema } from "@/components/seo/JsonLd";
+import { ADSENSE_CLIENT } from "@/lib/adsense";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -71,6 +73,8 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  // Server-rendered site-ownership tag for AdSense review (the script below is injected client-side).
+  ...(ADSENSE_CLIENT && { other: { "google-adsense-account": ADSENSE_CLIENT } }),
 };
 
 export default function RootLayout({
@@ -94,6 +98,15 @@ export default function RootLayout({
           </QuoteModalProvider>
         </LanguageProvider>
       </body>
+      {/* AdSense + Google's consent message (Privacy & messaging), which the footer's cookie-settings button reopens. */}
+      {ADSENSE_CLIENT && (
+        <Script
+          async
+          src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE_CLIENT}`}
+          crossOrigin="anonymous"
+          strategy="afterInteractive"
+        />
+      )}
     </html>
   );
 }

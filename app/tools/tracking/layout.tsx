@@ -4,7 +4,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Track Your Cargo & Express Shipments",
   description:
-    "Enter your tracking code or waybill number to see live updates from factory pickup in China all the way to final delivery at your door.",
+    "Enter your tracking code or waybill number to open it on the carrier's tracking page, or ask JCD's Shenzhen dispatch team for a status update on WhatsApp.",
   path: "/tools/tracking",
 });
 

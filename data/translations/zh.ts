@@ -1,14 +1,14 @@
 /**
  * Simplified Chinese (zh) Translation Dictionary
- * 捷成达国际货运 (JCD Forwarder) 官方中文术语字典
+ * 捷诚达国际货运 (JCD Forwarder) 官方中文术语字典
  */
 import type { TranslationDictionary } from "./en";
 
 export const zh: TranslationDictionary = {
   // Global & Brand
   brand: {
-    name: "捷成达国际货运",
-    fullName: "深圳市捷成达国际货运代理有限公司",
+    name: "捷诚达国际货运",
+    fullName: "深圳市捷诚达国际货运代理有限公司",
     shortDesc: "中国DDP双清包税专线 & 全球跨境物流",
   },
 
@@ -120,7 +120,7 @@ export const zh: TranslationDictionary = {
     launchWizard: "开启报价向导",
     whatsappDispatch: "WhatsApp 实时调度",
     companyDesc:
-      "深圳市捷成达国际货运代理有限公司（Shenzhen Jiechengda International Freight Forwarding Co., Ltd.）是经交通运输部门审批认证的权威国际货运代理企业，持有无船承运人（NVOCC）资质 GD20240307220907，专注中国至全球门到门DDP双清包税、亚马逊FBA头程入仓、海运整拼箱与空运包机集运。",
+      "深圳市捷诚达国际货运代理有限公司（Shenzhen Jiechengda International Freight Forwarding Co., Ltd.）是经交通运输部门审批认证的权威国际货运代理企业，持有无船承运人（NVOCC）资质 GD20240307220907，专注中国至全球门到门DDP双清包税、亚马逊FBA头程入仓、海运整拼箱与空运包机集运。",
     nvoccLicense: "无船承运人资质:",
     alibabaVerified: "阿里巴巴认证供应商:",
     ratingReviews: "4.7 / 5.0 好评 (48条认证评价)",
@@ -139,6 +139,8 @@ export const zh: TranslationDictionary = {
     licenseFiling: "无船承运人备案编号:",
     registeredIn: "注册地：中国广东省深圳市。",
     customsCompliance: "合规清关申明",
+    privacyPolicy: "隐私政策",
+    cookieSettings: "隐私与 Cookie 设置",
     alibabaStore: "阿里巴巴金牌店铺",
   },
 };
