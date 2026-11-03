@@ -30,13 +30,15 @@ import {
   Search,
   FileText,
 } from "lucide-react";
+import { withKeywordSeo } from "@/lib/keyword-seo";
+import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 
-export const metadata: Metadata = buildMetadata({
+export const metadata: Metadata = withKeywordSeo("/", buildMetadata({
   title: `${SITE_CONFIG.shortName} | China DDP Freight Forwarding & Global Logistics`,
   description: SITE_CONFIG.description,
   path: "/",
   absoluteTitle: true,
-});
+}));
 
 const featuredRoutes = TARGET_ROUTES.slice(0, 8);
 const featuredFaqs = FAQS.filter((f) => f.featured).slice(0, 6);
@@ -570,6 +572,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Keyword-map H2/H3 sections and internal links (copy lives in lib/keyword-seo-content.ts). FAQs off: this page already has its own FAQ section. */}
+      <KeywordSeoContent path="/" promoteMapH1 showFaqs={false} />
 
       {/* 8. FAQ ACCORDION */}
       <section className="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -21,8 +21,10 @@ import {
   PhoneCall,
   Boxes,
 } from "lucide-react";
+import { withKeywordSeo } from "@/lib/keyword-seo";
+import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withKeywordSeo("/services/trucking-freight", {
   title: "Cross-Border & Domestic Trucking Freight | China Inland & International Linehaul",
   description:
     "Authoritative trucking freight solutions by JCD Forwarder: China nationwide factory pickups, bonded customs cartage, cross-border China-Europe linehaul (TIR), China-ASEAN road transport, and destination drayage.",
@@ -38,7 +40,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: `${SITE_CONFIG.url}/images/og-default.jpg`, width: 1200, height: 630, alt: SITE_CONFIG.shortName }],
   },
-};
+});
 
 export default function TruckingFreightPage() {
   const serviceSchema = {
@@ -446,6 +448,9 @@ export default function TruckingFreightPage() {
           </div>
         </div>
       </section>
+
+      {/* Keyword-map H2/H3 sections and internal links (copy lives in lib/keyword-seo-content.ts). FAQs off: this page already has its own FAQ section. */}
+      <KeywordSeoContent path="/services/trucking-freight" promoteMapH1 showFaqs={false} />
 
       {/* 6. FAQ SECTION */}
       <section className="py-16 bg-white dark:bg-slate-900">

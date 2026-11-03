@@ -21,8 +21,10 @@ import {
   Warehouse,
   History,
 } from "lucide-react";
+import { withKeywordSeo } from "@/lib/keyword-seo";
+import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withKeywordSeo("/about-us", {
   title: { absolute: "About Us | Shenzhen Jiechengda International Freight Forwarding Co., Ltd." },
   description:
     "Learn about JCD Forwarder (Shenzhen Jiechengda), founded in 2015. Verified NVOCC License GD20240307220907, 5,000 m² Shenzhen consolidation warehouse, 300,000+ shipments delivered worldwide.",
@@ -38,7 +40,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: `${SITE_CONFIG.url}/images/og-default.jpg`, width: 1200, height: 630, alt: SITE_CONFIG.shortName }],
   },
-};
+});
 
 export default function AboutUsPage() {
   const localBusinessSchema = createLocalBusinessSchema();
@@ -341,6 +343,9 @@ export default function AboutUsPage() {
           ))}
         </div>
       </section>
+
+      {/* Keyword-map H2/H3 sections and internal links (copy lives in lib/keyword-seo-content.ts). */}
+      <KeywordSeoContent path="/about-us" promoteMapH1 />
 
       {/* 5. CALL TO ACTION */}
       <section className="py-16 bg-blue-600 text-white">

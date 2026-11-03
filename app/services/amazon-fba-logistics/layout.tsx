@@ -1,13 +1,21 @@
 import type { Metadata } from "next";
 import { buildMetadata } from "@/lib/seo";
+import { withKeywordSeo } from "@/lib/keyword-seo";
+import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 
-export const metadata: Metadata = buildMetadata({
+export const metadata: Metadata = withKeywordSeo("/services/amazon-fba-logistics", buildMetadata({
   title: "Amazon FBA First-Leg Logistics & Prep Solutions",
   description:
     "JCD Forwarder's Amazon FBA first-leg logistics: carton labeling, CARP/ISA appointment booking, GMA/EPAL palletizing, and direct fulfillment center delivery.",
   path: "/services/amazon-fba-logistics",
-});
+}));
 
 export default function AmazonFbaLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      {children}
+      {/* Keyword-map H2/H3 sections and internal links (copy lives in lib/keyword-seo-content.ts). */}
+      <KeywordSeoContent path="/services/amazon-fba-logistics" promoteMapH1 />
+    </>
+  );
 }

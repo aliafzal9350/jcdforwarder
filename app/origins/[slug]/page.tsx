@@ -40,6 +40,8 @@ import {
   ChevronRight,
   Award,
 } from 'lucide-react';
+import { withKeywordSeo, originSeoPath } from '@/lib/keyword-seo';
+import KeywordSeoContent from '@/components/seo/KeywordSeoContent';
 
 interface OriginPageProps {
   params: Promise<{ slug: string }>;
@@ -63,7 +65,7 @@ export async function generateMetadata({ params }: OriginPageProps): Promise<Met
   const title = `Shipping from ${origin.name} (${origin.chineseName}) | Warehouse Pickup & Consolidation`;
   const description = `Direct export logistics and factory pickup in ${origin.name}, China. ${origin.role}. Local warehouse consolidation, deepwater ocean berths, and express air freight.`;
 
-  return {
+  return withKeywordSeo(originSeoPath(origin.slug), {
     title,
     description,
     keywords: [
@@ -98,7 +100,7 @@ export async function generateMetadata({ params }: OriginPageProps): Promise<Met
       title,
       description,
     },
-  };
+  });
 }
 
 export default async function OriginPage({ params }: OriginPageProps) {
@@ -572,6 +574,9 @@ export default async function OriginPage({ params }: OriginPageProps) {
             </div>
           </div>
         </section>
+
+        {/* Keyword-map H2/H3 sections and internal links (copy lives in lib/keyword-seo-content.ts). */}
+        <KeywordSeoContent path={originSeoPath(origin.slug)} promoteMapH1 />
 
         {/* SECTION 4: CONVERSION CTA STRIP */}
         <section className="bg-slate-900 border-t border-slate-800 text-white py-14 px-4 sm:px-6 lg:px-8">

@@ -16,6 +16,14 @@ import {
   createBreadcrumbSchema,
 } from '@/components/seo/JsonLd';
 import { DownloadCatalogButton } from '@/components/routes/DownloadCatalogButton';
+import KeywordSeoContent from '@/components/seo/KeywordSeoContent';
+import {
+  getKeywordSeo,
+  getKeywordFaqs,
+  metaKeywords,
+  buildFaqPageSchema,
+  type SimpleFaq,
+} from '@/lib/keyword-seo';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
@@ -75,21 +83,27 @@ export async function generateMetadata({ params }: RoutePageProps): Promise<Meta
     };
   }
 
+  // Keyword map (data/keyword-seo-pages.json) supplies the meta keywords when this
+  // route is in the map. Title and H1 keep the "Shipping from China to {country}" format.
+  const keywordSeo = getKeywordSeo(`/routes/${route.slug}`);
+
   const title = `Shipping from China to ${route.name} | DDP Freight Rates & Transit Times`;
   const description = `Direct DDP freight forwarding from China to ${route.name}. Air DDP (8-12d), Sea DDP (25-35d), Rail DDP & Express. NVOCC licensed (GD20240307220907). Customs clearance & Amazon FBA delivery included.`;
 
   return {
     title,
     description,
-    keywords: [
-      `shipping from china to ${route.name.toLowerCase()}`,
-      `freight forwarder china to ${route.name.toLowerCase()}`,
-      `air ddp china to ${route.name.toLowerCase()}`,
-      `sea freight china to ${route.name.toLowerCase()}`,
-      `amazon fba shipping to ${route.name.toLowerCase()}`,
-      `customs duty china to ${route.name.toLowerCase()}`,
-      `jcd forwarder`,
-    ],
+    keywords: keywordSeo
+      ? [...metaKeywords(keywordSeo), 'jcd forwarder']
+      : [
+          `shipping from china to ${route.name.toLowerCase()}`,
+          `freight forwarder china to ${route.name.toLowerCase()}`,
+          `air ddp china to ${route.name.toLowerCase()}`,
+          `sea freight china to ${route.name.toLowerCase()}`,
+          `amazon fba shipping to ${route.name.toLowerCase()}`,
+          `customs duty china to ${route.name.toLowerCase()}`,
+          `jcd forwarder`,
+        ],
     alternates: {
       canonical: `https://jcdforwarder.com/routes/${route.slug}`,
     },
@@ -140,8 +154,23 @@ export default async function RoutePage({ params }: RoutePageProps) {
   });
   const contextualFaqs: FAQItem[] = [...routeSpecificFaqs, ...genericFaqs].slice(0, 8);
 
+  // Keyword-map data for this route (H1, H2/H3 sections, FAQs, internal links).
+  const seoPath = `/routes/${route.slug}`;
+  const keywordSeo = getKeywordSeo(seoPath);
+
+  // Answered keyword-map FAQs go first, then the existing contextual FAQs.
+  // Both feed ONE accordion and ONE FAQPage schema, so Google never sees two.
+  const keywordFaqs = getKeywordFaqs(seoPath);
+  const seenQuestions = new Set(keywordFaqs.map((f) => f.question.toLowerCase()));
+  const allFaqs: SimpleFaq[] = [
+    ...keywordFaqs,
+    ...contextualFaqs
+      .filter((f) => !seenQuestions.has(f.question.toLowerCase()))
+      .map((f) => ({ question: f.question, answer: f.answer })),
+  ];
+
   const logisticsSchema = createLogisticsServiceSchema(route);
-  const faqSchema = createFaqPageSchema(contextualFaqs);
+  const faqSchema = keywordFaqs.length > 0 ? buildFaqPageSchema(allFaqs) : createFaqPageSchema(contextualFaqs);
   const breadcrumbSchema = createBreadcrumbSchema([
     { name: 'Home', url: 'https://jcdforwarder.com' },
     { name: 'Routes', url: 'https://jcdforwarder.com/routes' },
@@ -648,6 +677,12 @@ export default async function RoutePage({ params }: RoutePageProps) {
           </div>
         </section>
 
+        {/* SECTION 3B: KEYWORD-MAP CONTENT (H2/H3 copy + internal links).
+            The map's H1 keyword (e.g. "Air Freight from China to USA") is kept as the first H2,
+            because the page H1 stays "Shipping from China to {country}".
+            FAQs are merged into the accordion below, so they are switched off here. */}
+        <KeywordSeoContent path={seoPath} showFaqs={false} leadingH2={keywordSeo?.h1} />
+
         {/* SECTION 4: CONTEXTUAL FAQS ACCORDION */}
         <section className="bg-slate-100/70 dark:bg-slate-900/50 py-16 border-t border-slate-200 dark:border-slate-800">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -664,7 +699,7 @@ export default async function RoutePage({ params }: RoutePageProps) {
             </div>
 
             <Accordion className="w-full bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
-              {contextualFaqs.map((faq, idx) => (
+              {allFaqs.map((faq, idx) => (
                 <AccordionItem key={idx} value={`faq-${idx}`}>
                   <AccordionTrigger className="text-sm font-semibold hover:no-underline hover:text-blue-600 px-5 py-4">
                     <span className="flex items-center gap-2 text-left">
@@ -718,3 +753,4 @@ export default async function RoutePage({ params }: RoutePageProps) {
     </>
   );
 }
+

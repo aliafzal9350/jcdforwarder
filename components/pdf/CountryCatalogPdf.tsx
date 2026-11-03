@@ -218,7 +218,7 @@ export function CountryCatalogPdf({ route, assets = {} }: CountryCatalogPdfProps
   const ddpAirTransit = '6–10 Days';
   const ddpSeaTransit = oceanTransit.includes('Days') ? `${oceanTransit} Door` : '20–35 Days Door';
 
-  const deMinimis = route.deMinimisThreshold || '$800 USD';
+  const deMinimis = route.deMinimisThreshold || 'Contact us for current rules';
   const customsAuth = route.customsAuthority || 'Customs Authority';
   const vatGst = route.vatGstRate || 'Standard Rate';
   const palletDim = route.palletSpecs?.dimensions || '1.20m x 1.00m x 1.80m (GMA Grade B+)';

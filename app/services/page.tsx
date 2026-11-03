@@ -19,8 +19,10 @@ import {
   MessageCircle,
   Award,
 } from "lucide-react";
+import { withKeywordSeo } from "@/lib/keyword-seo";
+import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withKeywordSeo("/services", {
   title: { absolute: "Comprehensive International Freight Forwarding Services | JCD Forwarder" },
   description:
     "Explore JCD Forwarder's six core international logistics services: Air Freight, Sea Freight (FCL/LCL), Rail Express, DDP Door-to-Door, Trucking Freight, and Express Courier. Reliable China export logistics with verified NVOCC license.",
@@ -36,7 +38,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: `${SITE_CONFIG.url}/images/og-default.jpg`, width: 1200, height: 630, alt: SITE_CONFIG.shortName }],
   },
-};
+});
 
 const servicesBreadcrumbSchema = createBreadcrumbSchema([
   { name: "Home", url: SITE_CONFIG.url },
@@ -242,6 +244,9 @@ export default function ServicesIndexPage() {
           </div>
         </div>
       </section>
+
+      {/* Keyword-map H2/H3 sections and internal links (copy lives in lib/keyword-seo-content.ts). */}
+      <KeywordSeoContent path="/services" promoteMapH1 />
 
       {/* CTA */}
       <section className="py-16 bg-slate-950 text-white text-center">

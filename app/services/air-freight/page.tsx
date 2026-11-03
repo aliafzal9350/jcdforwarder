@@ -18,8 +18,10 @@ import {
   Scale,
   Award,
 } from "lucide-react";
+import { withKeywordSeo } from "@/lib/keyword-seo";
+import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withKeywordSeo("/services/air-freight", {
   title: "China Air Freight & Air DDP Logistics | Direct Flights & Pure Battery Channels",
   description:
     "Authoritative China air freight and Air DDP services from Shenzhen (SZX), Guangzhou (CAN), and Hong Kong (HKG) to Europe, USA, and global destinations. UN38.3 pure battery lines, 5-7 day express transit, and wheel-to-wheel customs clearance.",
@@ -35,7 +37,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: `${SITE_CONFIG.url}/images/og-default.jpg`, width: 1200, height: 630, alt: SITE_CONFIG.shortName }],
   },
-};
+});
 
 export default function AirFreightPage() {
   const serviceSchema = {
@@ -557,6 +559,9 @@ export default function AirFreightPage() {
           </div>
         </div>
       </section>
+
+      {/* Keyword-map H2/H3 sections and internal links (copy lives in lib/keyword-seo-content.ts). */}
+      <KeywordSeoContent path="/services/air-freight" promoteMapH1 />
 
       {/* 6. CALL TO ACTION BAR */}
       <section className="py-16 bg-blue-600 text-white">

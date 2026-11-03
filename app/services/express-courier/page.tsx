@@ -20,8 +20,10 @@ import {
   PhoneCall,
   Globe2,
 } from "lucide-react";
+import { withKeywordSeo } from "@/lib/keyword-seo";
+import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = withKeywordSeo("/services/express-courier", {
   title: "International Express Courier Service | Fast Global Door-to-Door Delivery",
   description:
     "Tier-1 international express courier services by JCD Forwarder: DHL, FedEx, UPS partner rates, 2-4 day global transit, factory sample handling, prototype logistics, and pure battery express lines.",
@@ -37,7 +39,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [{ url: `${SITE_CONFIG.url}/images/og-default.jpg`, width: 1200, height: 630, alt: SITE_CONFIG.shortName }],
   },
-};
+});
 
 export default function ExpressCourierPage() {
   const serviceSchema = {
@@ -377,6 +379,9 @@ export default function ExpressCourierPage() {
           </div>
         </div>
       </section>
+
+      {/* Keyword-map H2/H3 sections and internal links (copy lives in lib/keyword-seo-content.ts). FAQs off: this page already has its own FAQ section. */}
+      <KeywordSeoContent path="/services/express-courier" promoteMapH1 showFaqs={false} />
 
       {/* 5. FAQ SECTION */}
       <section className="py-16 bg-slate-50 dark:bg-slate-950 border-t border-slate-200 dark:border-slate-800">
