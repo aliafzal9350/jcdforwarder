@@ -2697,3 +2697,13 @@ export function getRouteSummaryList(): Array<{ code: string; name: string; slug:
     region: r.region,
   }));
 }
+
+/**
+ * Door-to-door transit days for the first mode of a given type on a route, without the
+ * bracketed note (e.g. "40–45 Days (Door-to-Door)" -> "40–45 Days"). Single source for
+ * meta descriptions, hero tiles and the homepage table so the numbers never disagree.
+ */
+export function getModeTransitDays(route: CountryRoute, type: TransitMode['type']): string | undefined {
+  const mode = route.modes.find((m) => m.type === type);
+  return mode?.transitDays.split('(')[0].trim();
+}

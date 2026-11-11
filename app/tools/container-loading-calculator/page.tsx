@@ -134,7 +134,7 @@ Please send me an all-in DDP freight quote from China.`;
   }, [container, length, width, height, weightPerCarton, quantity, calculations, unitSystem]);
 
   return (
-    <main className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 pb-20">
+    <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100 pb-20">
       {/* Top Breadcrumb */}
       <div className="border-b border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-xs text-slate-500">
@@ -584,7 +584,7 @@ Please send me an all-in DDP freight quote from China.`;
           </div>
         </div>
       </div>
-    </main>
+    </div>
   );
 }
 

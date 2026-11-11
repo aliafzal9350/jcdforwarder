@@ -49,15 +49,13 @@ export function requireKeywordSeo(path: string): PageSeo {
  */
 export function keywordMetadata(path: string, opts: { description?: string } = {}): Metadata {
   const p = requireKeywordSeo(path);
-  return {
-    ...buildMetadata({
-      title: p.title,
-      description: opts.description ?? p.description,
-      path,
-      absoluteTitle: true,
-    }),
-    keywords: metaKeywords(p),
-  };
+  // No meta keywords: Google ignores the tag and it only publishes the keyword list to competitors.
+  return buildMetadata({
+    title: p.title,
+    description: opts.description ?? p.description,
+    path,
+    absoluteTitle: true,
+  });
 }
 
 /**
@@ -66,22 +64,16 @@ export function keywordMetadata(path: string, opts: { description?: string } = {
  * Returns the metadata unchanged when the path is not in the keyword map.
  */
 export function withKeywordSeo(path: string, base: Metadata): Metadata {
+  // Drop any meta keywords the page defined (Google ignores them).
+  const { keywords: _unused, ...rest } = base;
+  void _unused;
   const p = getKeywordSeo(path);
-  if (!p) return base;
-  const existing = Array.isArray(base.keywords)
-    ? base.keywords
-    : typeof base.keywords === "string"
-      ? base.keywords.split(",")
-      : [];
-  const keywords = Array.from(
-    new Set([...metaKeywords(p), ...existing.map((k) => k.trim().toLowerCase())]),
-  ).slice(0, 20);
+  if (!p) return rest;
   return {
-    ...base,
+    ...rest,
     title: { absolute: p.title },
-    keywords,
-    ...(base.openGraph ? { openGraph: { ...base.openGraph, title: p.title } } : {}),
-    ...(base.twitter ? { twitter: { ...base.twitter, title: p.title } } : {}),
+    ...(rest.openGraph ? { openGraph: { ...rest.openGraph, title: p.title } } : {}),
+    ...(rest.twitter ? { twitter: { ...rest.twitter, title: p.title } } : {}),
   };
 }
 

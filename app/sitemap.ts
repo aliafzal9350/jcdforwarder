@@ -161,7 +161,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  // 44 Programmatic Country Route Silos
+  // Country route pages
   const routePages: MetadataRoute.Sitemap = TARGET_ROUTES.map((route) => ({
     url: `${baseUrl}/routes/${route.slug}`,
     lastModified: currentDate,
@@ -169,7 +169,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
-  // 7 Programmatic Chinese Origin Hub Silos
+  // Chinese origin hub pages
   const originPages: MetadataRoute.Sitemap = ORIGIN_HUBS.map((origin) => ({
     url: `${baseUrl}/origins/${origin.slug}`,
     lastModified: currentDate,

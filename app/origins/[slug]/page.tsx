@@ -128,7 +128,7 @@ export default async function OriginPage({ params }: OriginPageProps) {
       <JsonLd schema={localBusinessSchema} />
       <JsonLd schema={breadcrumbSchema} />
 
-      <main className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+      <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
         {/* Breadcrumb Navigation */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-xs text-slate-500">
           <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 flex-wrap">
@@ -611,7 +611,7 @@ export default async function OriginPage({ params }: OriginPageProps) {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }

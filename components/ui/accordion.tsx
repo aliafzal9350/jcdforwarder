@@ -53,11 +53,16 @@ function AccordionTrigger({
 function AccordionContent({
   className,
   children,
+  hiddenUntilFound = true,
   ...props
 }: AccordionPrimitive.Panel.Props) {
+  // hiddenUntilFound keeps closed answers in the server HTML (hidden="until-found"), so
+  // Google can read every FAQ answer and the browser's Ctrl+F can open a matching panel.
+  // Without it, closed panels are not rendered at all and crawlers only see the questions.
   return (
     <AccordionPrimitive.Panel
       data-slot="accordion-content"
+      hiddenUntilFound={hiddenUntilFound}
       className="overflow-hidden px-4 text-sm data-open:animate-accordion-down data-closed:animate-accordion-up"
       {...props}
     >

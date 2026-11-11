@@ -465,7 +465,7 @@ Prepared via JCD Forwarder (https://jcdforwarder.com/tools/packing-list-generato
       </section>
 
       {/* 2. MAIN TOOL WRAPPER */}
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 -mt-6">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 -mt-6">
         {/* --- STAGE 1: TEMPLATE PICKER VIEW --- */}
         {currentStep === "template-picker" && (
           <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 sm:p-10 shadow-xl border border-slate-200/80 dark:border-slate-800 space-y-8 animate-in fade-in duration-300">
@@ -2035,7 +2035,7 @@ Prepared via JCD Forwarder (https://jcdforwarder.com/tools/packing-list-generato
             </div>
           </div>
         </section>
-      </main>
+      </div>
 
       {/* Print Specific Stylesheet to guarantee clean single-sheet PDF output */}
       <style jsx global>{`

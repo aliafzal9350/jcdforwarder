@@ -3,7 +3,7 @@ import type { LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { SITE_CONFIG, getWhatsAppUrl } from "@/data/siteConfig";
 import { ORIGIN_HUBS } from "@/data/origins";
-import { TARGET_ROUTES } from "@/data/routes";
+import { TARGET_ROUTES, getModeTransitDays } from "@/data/routes";
 import { FAQS } from "@/data/faqs";
 import { buildMetadata } from "@/lib/seo";
 import { Hero } from "@/components/home/Hero";
@@ -35,7 +35,8 @@ import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 
 export const metadata: Metadata = withKeywordSeo("/", buildMetadata({
   title: `${SITE_CONFIG.shortName} | China DDP Freight Forwarding & Global Logistics`,
-  description: SITE_CONFIG.description,
+  description:
+    "China freight forwarder in Shenzhen since 2015. Air, sea, rail and DDP door-to-door shipping to 44 countries, duties included. Licensed NVOCC. Quote in 2 hours.",
   path: "/",
   absoluteTitle: true,
 }));
@@ -415,10 +416,10 @@ export default function HomePage() {
             </div>
 
             <Link
-              href="/routes/shipping-from-china-to-usa"
+              href="/routes"
               className="inline-flex items-center gap-2 text-xs font-bold text-blue-600 hover:underline"
             >
-              <span>Browse All 44 Programmatic Routes</span>
+              <span>Browse All {TARGET_ROUTES.length} Country Routes</span>
               <ArrowRight className="h-3.5 w-3.5" />
             </Link>
           </div>
@@ -430,7 +431,7 @@ export default function HomePage() {
                 <tr className="border-b border-slate-200 dark:border-slate-800 text-left text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
                   <th className="py-4 pl-5 pr-4 font-bold">Destination</th>
                   <th className="py-4 px-4 font-bold">De Minimis</th>
-                  <th className="py-4 px-4 font-bold">Air Express</th>
+                  <th className="py-4 px-4 font-bold">Air Freight</th>
                   <th className="py-4 px-4 font-bold">Sea Freight</th>
                   <th className="py-4 pr-5 pl-4 font-bold text-right">Action</th>
                 </tr>
@@ -449,8 +450,8 @@ export default function HomePage() {
                       <span className="ml-2 text-xs font-mono text-slate-400">{route.code}</span>
                     </td>
                     <td className="py-4 px-4 text-slate-600 dark:text-slate-400">{route.deMinimisThreshold}</td>
-                    <td className="py-4 px-4 text-slate-600 dark:text-slate-400">5–7 Days</td>
-                    <td className="py-4 px-4 text-slate-600 dark:text-slate-400">14–28 Days</td>
+                    <td className="py-4 px-4 text-slate-600 dark:text-slate-400">{getModeTransitDays(route, "air") ?? "—"}</td>
+                    <td className="py-4 px-4 text-slate-600 dark:text-slate-400">{getModeTransitDays(route, "sea") ?? "—"}</td>
                     <td className="py-4 pr-5 pl-4 text-right">
                       <QuoteTriggerButton
                         destinationSlug={route.slug}

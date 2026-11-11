@@ -6,7 +6,7 @@ import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 export const metadata: Metadata = withKeywordSeo("/services/sea-freight-fcl-lcl", buildMetadata({
   title: "Ocean Freight FCL & LCL Consolidation",
   description:
-    "JCD Forwarder's ocean freight services: 20GP/40GP/40HQ/45HQ FCL container booking and weekly LCL consolidation from China's major ports.",
+    "Sea freight from China: FCL containers and weekly LCL from Shenzhen, Ningbo, Shanghai and Qingdao to 44 countries. Door-to-door DDP available. Free quote.",
   path: "/services/sea-freight-fcl-lcl",
 }));
 

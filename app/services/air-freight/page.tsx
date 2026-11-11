@@ -24,14 +24,14 @@ import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 export const metadata: Metadata = withKeywordSeo("/services/air-freight", {
   title: "China Air Freight & Air DDP Logistics | Direct Flights & Pure Battery Channels",
   description:
-    "Authoritative China air freight and Air DDP services from Shenzhen (SZX), Guangzhou (CAN), and Hong Kong (HKG) to Europe, USA, and global destinations. UN38.3 pure battery lines, 5-7 day express transit, and wheel-to-wheel customs clearance.",
+    "Air freight from China in 5–7 business days, door to door with duties and VAT included. Battery cargo approved. Get an itemized quote within 2 hours.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/services/air-freight`,
   },
   openGraph: {
     title: "China Air Freight & Air DDP Shipping | JCD Forwarder NVOCC",
     description:
-      "Direct air charters, daily freighter space, and hazardous battery channels from China to 44 global destinations. NVOCC License GD20240307220907.",
+      "Air freight from China with duties included: priority 5–7 days, economy 8–12 days, certified battery channel. Licensed NVOCC GD20240307220907.",
     url: `${SITE_CONFIG.url}/services/air-freight`,
     siteName: SITE_CONFIG.name,
     type: "website",

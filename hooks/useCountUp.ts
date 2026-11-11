@@ -1,29 +1,20 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { animate } from "framer-motion";
-
 interface UseCountUpOptions {
   duration?: number;
   disabled?: boolean;
   decimals?: number;
 }
 
-/** Animates a number from 0 to `target` once, on mount. Set `disabled` (e.g. from useReducedMotion) to skip straight to the final value. */
+/**
+ * Returns the final metric value.
+ *
+ * This used to animate from 0 to `target` after mount, which meant the server-rendered HTML
+ * (what Google and link previews read) showed "0+ Completed Shipments" and "0.0 / 5.0".
+ * Real numbers in the first HTML matter more for trust and SEO than the animation, so the
+ * value is now returned as-is. The signature is unchanged so callers need no edits.
+ */
 export function useCountUp(target: number, options: UseCountUpOptions = {}) {
-  const { duration = 1.4, disabled = false, decimals = 0 } = options;
-  const [value, setValue] = useState(0);
-
-  useEffect(() => {
-    if (disabled) return;
-
-    const controls = animate(0, target, {
-      duration,
-      ease: "easeOut",
-      onUpdate: (v) => setValue(Number(v.toFixed(decimals))),
-    });
-    return () => controls.stop();
-  }, [target, duration, disabled, decimals]);
-
-  return disabled ? target : value;
+  const { decimals = 0 } = options;
+  return Number(target.toFixed(decimals));
 }

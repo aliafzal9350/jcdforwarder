@@ -29,7 +29,11 @@ type Props = {
    * never outputs two FAQPage schemas.
    */
   showFaqs?: boolean;
-  /** Render the related-pages link block. */
+  /**
+   * Render the related-pages link block. Off by default: the keyword map's anchors pointed at
+   * unrelated pages (e.g. "Shipping Agent China to UK" -> the sea freight page), which reads as
+   * keyword-anchor spam. Turn on per page only after checking every link in internalLinks.
+   */
   showLinks?: boolean;
   linksTitle?: string;
   /**
@@ -50,7 +54,7 @@ export default function KeywordSeoContent({
   path,
   showEmpty = false,
   showFaqs = true,
-  showLinks = true,
+  showLinks = false,
   linksTitle = "Related Shipping Services",
   leadingH2,
   promoteMapH1 = false,

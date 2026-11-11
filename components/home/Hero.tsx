@@ -152,11 +152,11 @@ export function Hero() {
           {/* Trust Metric Badges */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-slate-800/80">
             <div>
-              <div className="text-2xl sm:text-3xl font-black text-white">{shipments.toLocaleString()}+</div>
+              <div className="text-2xl sm:text-3xl font-black text-white">{shipments.toLocaleString("en-US")}+</div>
               <div className="text-xs text-slate-400 mt-0.5">{t("hero.completedShipments")}</div>
             </div>
             <div>
-              <div className="text-2xl sm:text-3xl font-black text-blue-400">{importers.toLocaleString()}+</div>
+              <div className="text-2xl sm:text-3xl font-black text-blue-400">{importers.toLocaleString("en-US")}+</div>
               <div className="text-xs text-slate-400 mt-0.5">{t("hero.importersServed")}</div>
             </div>
             <div>

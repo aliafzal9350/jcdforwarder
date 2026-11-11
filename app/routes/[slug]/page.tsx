@@ -6,6 +6,7 @@ import {
   TARGET_ROUTES,
   getRouteBySlug,
   getAllRouteSlugs,
+  getModeTransitDays,
   type CountryRoute,
 } from '@/data/routes';
 import { FAQS, type FAQItem } from '@/data/faqs';
@@ -20,7 +21,6 @@ import KeywordSeoContent from '@/components/seo/KeywordSeoContent';
 import {
   getKeywordSeo,
   getKeywordFaqs,
-  metaKeywords,
   buildFaqPageSchema,
   type SimpleFaq,
 } from '@/lib/keyword-seo';
@@ -83,27 +83,18 @@ export async function generateMetadata({ params }: RoutePageProps): Promise<Meta
     };
   }
 
-  // Keyword map (data/keyword-seo-pages.json) supplies the meta keywords when this
-  // route is in the map. Title and H1 keep the "Shipping from China to {country}" format.
-  const keywordSeo = getKeywordSeo(`/routes/${route.slug}`);
+  // Transit times come from this route's own data, so the Google snippet always matches
+  // the numbers shown on the page (previously every country said "Air 8-12d, Sea 25-35d").
+  const airDays = getModeTransitDays(route, 'air');
+  const seaDays = getModeTransitDays(route, 'sea');
+  const timing = [airDays && `Air ${airDays}`, seaDays && `sea ${seaDays}`].filter(Boolean).join(', ');
 
-  const title = `Shipping from China to ${route.name} | DDP Freight Rates & Transit Times`;
-  const description = `Direct DDP freight forwarding from China to ${route.name}. Air DDP (8-12d), Sea DDP (25-35d), Rail DDP & Express. NVOCC licensed (GD20240307220907). Customs clearance & Amazon FBA delivery included.`;
+  const title = `Shipping from China to ${route.name} | Sea & Air Freight`;
+  const description = `Shipping from China to ${route.name} door to door${timing ? `: ${timing}` : ''}. Customs, duties & taxes included (DDP). Free quote in 2 hours.`;
 
   return {
     title,
     description,
-    keywords: keywordSeo
-      ? [...metaKeywords(keywordSeo), 'jcd forwarder']
-      : [
-          `shipping from china to ${route.name.toLowerCase()}`,
-          `freight forwarder china to ${route.name.toLowerCase()}`,
-          `air ddp china to ${route.name.toLowerCase()}`,
-          `sea freight china to ${route.name.toLowerCase()}`,
-          `amazon fba shipping to ${route.name.toLowerCase()}`,
-          `customs duty china to ${route.name.toLowerCase()}`,
-          `jcd forwarder`,
-        ],
     alternates: {
       canonical: `https://jcdforwarder.com/routes/${route.slug}`,
     },
@@ -188,7 +179,7 @@ export default async function RoutePage({ params }: RoutePageProps) {
       <JsonLd schema={faqSchema} />
       <JsonLd schema={breadcrumbSchema} />
 
-      <main className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+      <div className="min-h-screen bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
         {/* Breadcrumb Navigation */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-xs text-slate-500">
           <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 flex-wrap">
@@ -254,13 +245,13 @@ export default async function RoutePage({ params }: RoutePageProps) {
                   <div className="bg-slate-800/80 rounded-xl p-3.5 border border-slate-700/60">
                     <div className="text-xs text-slate-400">Fast Air DDP</div>
                     <div className="text-sm sm:text-base font-bold text-emerald-400 mt-1">
-                      {route.modes.find((m) => m.type === 'air')?.transitDays.split('(')[0] || '7–12 Days'}
+                      {getModeTransitDays(route, 'air') || '7–12 Days'}
                     </div>
                   </div>
                   <div className="bg-slate-800/80 rounded-xl p-3.5 border border-slate-700/60">
                     <div className="text-xs text-slate-400">Standard Sea DDP</div>
                     <div className="text-sm sm:text-base font-bold text-blue-400 mt-1">
-                      {route.modes.find((m) => m.type === 'sea')?.transitDays.split('(')[0] || '25–40 Days'}
+                      {getModeTransitDays(route, 'sea') || '25–40 Days'}
                     </div>
                   </div>
                   <div className="bg-slate-800/80 rounded-xl p-3.5 border border-slate-700/60">
@@ -749,7 +740,7 @@ export default async function RoutePage({ params }: RoutePageProps) {
             </div>
           </div>
         </section>
-      </main>
+      </div>
     </>
   );
 }
