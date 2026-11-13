@@ -19,7 +19,8 @@ import {
   Award,
 } from "lucide-react";
 import { withKeywordSeo } from "@/lib/keyword-seo";
-import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
+import PageGuide from "@/components/guide/PageGuide";
+import { getGuide } from "@/data/guides";
 
 export const metadata: Metadata = withKeywordSeo("/services/air-freight", {
   title: "China Air Freight & Air DDP Logistics | Direct Flights & Pure Battery Channels",
@@ -560,8 +561,8 @@ export default function AirFreightPage() {
         </div>
       </section>
 
-      {/* Keyword-map H2/H3 sections and internal links (copy lives in lib/keyword-seo-content.ts). */}
-      <KeywordSeoContent path="/services/air-freight" promoteMapH1 />
+      {/* Long-form guide with FAQs and FAQPage schema (content lives in data/guides/air-freight.ts). */}
+      <PageGuide guide={getGuide("/services/air-freight")!} />
 
       {/* 6. CALL TO ACTION BAR */}
       <section className="py-16 bg-blue-600 text-white">

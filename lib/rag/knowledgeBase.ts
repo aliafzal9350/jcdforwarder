@@ -315,7 +315,7 @@ ${ONLINE_TOOLS.map((tool) => `• ${tool.title} (${tool.href}): ${tool.summary}`
     ],
     content: `JCD Forwarder ships from China to exactly ${SERVED_COUNTRY_COUNT} destination countries:
 ${formatServedCountries()}
-Countries not on this list are not currently served (for example Pakistan, Saudi Arabia, Nigeria, Brazil, Turkey, Indonesia).`,
+Countries not on this list are not currently served (for example Pakistan, Nigeria, Brazil, Turkey, Indonesia).`,
     suggestedAction: {
       type: 'quote',
       label: 'Request Freight Quote'

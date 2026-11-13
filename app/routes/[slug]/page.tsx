@@ -18,6 +18,8 @@ import {
 } from '@/components/seo/JsonLd';
 import { DownloadCatalogButton } from '@/components/routes/DownloadCatalogButton';
 import KeywordSeoContent from '@/components/seo/KeywordSeoContent';
+import PageGuide from '@/components/guide/PageGuide';
+import { getGuide } from '@/data/guides';
 import {
   getKeywordSeo,
   getKeywordFaqs,
@@ -149,16 +151,22 @@ export default async function RoutePage({ params }: RoutePageProps) {
   const seoPath = `/routes/${route.slug}`;
   const keywordSeo = getKeywordSeo(seoPath);
 
+  // Long-form guide (data/guides) replaces the keyword-map sections when a route has one.
+  const guide = getGuide(seoPath);
+
   // Answered keyword-map FAQs go first, then the existing contextual FAQs.
   // Both feed ONE accordion and ONE FAQPage schema, so Google never sees two.
-  const keywordFaqs = getKeywordFaqs(seoPath);
+  // Routes with a guide use only the guide's country-specific FAQs.
+  const keywordFaqs = guide ? guide.faqs : getKeywordFaqs(seoPath);
   const seenQuestions = new Set(keywordFaqs.map((f) => f.question.toLowerCase()));
-  const allFaqs: SimpleFaq[] = [
-    ...keywordFaqs,
-    ...contextualFaqs
-      .filter((f) => !seenQuestions.has(f.question.toLowerCase()))
-      .map((f) => ({ question: f.question, answer: f.answer })),
-  ];
+  const allFaqs: SimpleFaq[] = guide
+    ? keywordFaqs
+    : [
+        ...keywordFaqs,
+        ...contextualFaqs
+          .filter((f) => !seenQuestions.has(f.question.toLowerCase()))
+          .map((f) => ({ question: f.question, answer: f.answer })),
+      ];
 
   const logisticsSchema = createLogisticsServiceSchema(route);
   const faqSchema = keywordFaqs.length > 0 ? buildFaqPageSchema(allFaqs) : createFaqPageSchema(contextualFaqs);
@@ -672,7 +680,11 @@ export default async function RoutePage({ params }: RoutePageProps) {
             The map's H1 keyword (e.g. "Air Freight from China to USA") is kept as the first H2,
             because the page H1 stays "Shipping from China to {country}".
             FAQs are merged into the accordion below, so they are switched off here. */}
-        <KeywordSeoContent path={seoPath} showFaqs={false} leadingH2={keywordSeo?.h1} />
+        {guide ? (
+          <PageGuide guide={guide} showFaqs={false} />
+        ) : (
+          <KeywordSeoContent path={seoPath} showFaqs={false} leadingH2={keywordSeo?.h1} />
+        )}
 
         {/* SECTION 4: CONTEXTUAL FAQS ACCORDION */}
         <section className="bg-slate-100/70 dark:bg-slate-900/50 py-16 border-t border-slate-200 dark:border-slate-800">

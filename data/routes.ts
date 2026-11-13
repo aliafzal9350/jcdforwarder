@@ -359,7 +359,7 @@ export const TARGET_ROUTES: CountryRoute[] = [
         name: 'Sea DDP (Felixstowe / Southampton Container)',
         type: 'sea',
         transitDays: '40–45 Days (Door-to-Door)',
-        seaOrFlightTime: '23–28 Days Ocean Voyage',
+        seaOrFlightTime: '28–35 Days Ocean Voyage (via Suez)',
         originHubs: ['Shenzhen Yantian (YTN)', 'Ningbo (NGB)', 'Shanghai (SGH)'],
         destinationHubs: ['Port of Felixstowe (GBFXT)', 'London Gateway (GBLGP)'],
         features: ['Direct UK bonded warehouse devanning', 'DPD parcel dispatch or Amazon pallet trucking'],
@@ -389,7 +389,7 @@ export const TARGET_ROUTES: CountryRoute[] = [
       },
     ],
     portPairs: [
-      { originPort: 'Shenzhen Yantian', originCode: 'CNYTN', destinationPort: 'Port of Felixstowe', destinationCode: 'GBFXT', transitDays: '23–28 Days Sea Run' },
+      { originPort: 'Shenzhen Yantian', originCode: 'CNYTN', destinationPort: 'Port of Felixstowe', destinationCode: 'GBFXT', transitDays: '28–35 Days Sea Run' },
     ],
     airportPairs: [
       { originAirport: 'Guangzhou Baiyun', originIata: 'CAN', destinationAirport: 'London Heathrow', destinationIata: 'LHR', flightHours: '11.5 Hours' },
@@ -1892,6 +1892,82 @@ export const TARGET_ROUTES: CountryRoute[] = [
     ],
     airportPairs: [
       { originAirport: 'Guangzhou Baiyun', originIata: 'CAN', destinationAirport: 'Dubai International', destinationIata: 'DXB', flightHours: '7.5 Hours' },
+    ],
+  },
+
+  // 32b. SAUDI ARABIA (SA)
+  // Transit times are JCD Forwarder service estimates; customs facts checked November 2026
+  // (ZATCA, FASAH, SABER/SASO). Confirm commercial terms per shipment.
+  {
+    code: 'SA',
+    slug: 'shipping-from-china-to-saudi-arabia',
+    name: 'Saudi Arabia',
+    region: 'Middle East',
+    flag: '🇸🇦',
+    currency: 'SAR (﷼)',
+    deMinimisThreshold: 'SAR 1,000 (duty exemption for low-value personal shipments; 15% VAT still applies)',
+    dutyFormula: 'Customs Duty = CIF Value x GCC Common Customs Tariff rate (5% for most goods); VAT = (CIF Value + Duty) x 15%',
+    vatGstRate: '15% Standard Saudi VAT',
+    customsAuthority: 'Zakat, Tax and Customs Authority (ZATCA)',
+    customsRequirements: [
+      'Saudi Commercial Registration (CR) and importer registered on the FASAH customs platform',
+      'SABER (SASO) Product Certificate for regulated goods and a Shipment Certificate for every consignment',
+      'Commercial invoice, packing list and certificate of origin matching the SABER records',
+      'Arabic labelling for consumer goods; SFDA approval for food, cosmetics and medical products',
+    ],
+    topAmazonWarehouses: ['Amazon.sa FCs in Riyadh (Central Region)', 'Amazon.sa FCs in Jeddah (Western Region)', 'Amazon.sa FCs in Dammam (Eastern Region)'],
+    mainSeaports: ['Jeddah Islamic Port (SAJED)', 'King Abdulaziz Port, Dammam (SADMM)', 'King Abdullah Port (SAKAC)'],
+    mainAirports: ['King Khalid International, Riyadh (RUH)', 'King Abdulaziz International, Jeddah (JED)', 'King Fahd International, Dammam (DMM)'],
+    palletSpecs: {
+      dimensions: '1.20m x 1.00m x 1.60m',
+      palletType: 'Standard 4-Way Wooden Pallet (Heat-Treated ISPM 15)',
+      maxPalletWeightKg: 680.0,
+      maxDoubleStackHeightM: 2.54,
+      cartonMaxWeightKg: 23.0,
+      cartonMaxSingleDimensionCm: 63.5,
+      weightTiers: { standardLimitKg: 23.0, teamLiftRangeKg: '23.0 kg – 45.0 kg', mechLiftThresholdKg: 45.0 },
+    },
+    modes: [
+      {
+        name: 'Air DDP (Riyadh RUH / Jeddah JED)',
+        type: 'air',
+        transitDays: '6–9 Business Days',
+        seaOrFlightTime: '8–9 Hours Flight',
+        originHubs: ['Guangzhou (CAN)', 'Shenzhen (SZX)', 'Hong Kong (HKG)'],
+        destinationHubs: ['Riyadh (RUH)', 'Jeddah (JED)', 'Dammam (DMM)'],
+        features: ['Customs clearance through FASAH', 'Delivery by SMSA / Aramex or truck', 'SABER shipment certificate checked before departure'],
+        chargeableWeightRule: 'Air: L x W x H (cm) / 6,000',
+        batteryCargoAllowed: true,
+      },
+      {
+        name: 'Sea DDP (Jeddah / Dammam)',
+        type: 'sea',
+        transitDays: '30–40 Days (Door-to-Door)',
+        seaOrFlightTime: '20–30 Days Ocean Voyage',
+        originHubs: ['Shenzhen Yantian (YTN)', 'Shekou (SKU)', 'Ningbo (NGB)', 'Shanghai (SHA)'],
+        destinationHubs: ['Jeddah Islamic Port (SAJED)', 'King Abdulaziz Port Dammam (SADMM)'],
+        features: ['FCL and weekly LCL', 'Jeddah for the west, Dammam for Riyadh and the east', 'Pallet or parcel delivery nationwide'],
+        chargeableWeightRule: 'Ocean LCL: L x W x H (cm) / 1,000,000',
+        batteryCargoAllowed: true,
+      },
+      {
+        name: 'Express Courier',
+        type: 'express',
+        transitDays: '3–6 Business Days',
+        originHubs: ['Hong Kong Hub', 'Shenzhen Hub'],
+        destinationHubs: ['Riyadh, Jeddah, Dammam and nationwide'],
+        features: ['Samples and urgent parcels', 'Door-to-door'],
+        chargeableWeightRule: 'Express: L x W x H (cm) / 5,000',
+        batteryCargoAllowed: true,
+      },
+    ],
+    portPairs: [
+      { originPort: 'Shenzhen Yantian', originCode: 'CNYTN', destinationPort: 'Jeddah Islamic Port', destinationCode: 'SAJED', transitDays: '20–26 Days Sea Run' },
+      { originPort: 'Shenzhen Yantian', originCode: 'CNYTN', destinationPort: 'King Abdulaziz Port Dammam', destinationCode: 'SADMM', transitDays: '22–30 Days Sea Run' },
+    ],
+    airportPairs: [
+      { originAirport: 'Guangzhou Baiyun', originIata: 'CAN', destinationAirport: 'King Khalid International, Riyadh', destinationIata: 'RUH', flightHours: '8.5 Hours' },
+      { originAirport: 'Hong Kong International', originIata: 'HKG', destinationAirport: 'King Abdulaziz International, Jeddah', destinationIata: 'JED', flightHours: '9.0 Hours' },
     ],
   },
 

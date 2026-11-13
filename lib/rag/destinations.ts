@@ -34,6 +34,7 @@ const WEAK_ALIASES = new Set(['hyderabad']);
 
 // Common names, major cities and abbreviations for served countries.
 const SERVED_ALIASES: Record<string, string[]> = {
+  SA: ['ksa', 'saudi', 'riyadh', 'jeddah', 'jiddah', 'dammam', 'mecca', 'makkah', 'khobar', '沙特', '利雅得', '吉达', '达曼'],
   US: ['usa', 'u.s.a', 'u.s.', 'america', 'united states of america', 'new york', 'new jersey', 'los angeles', 'california', 'texas', 'florida', 'chicago', 'houston', 'miami', '美利坚'],
   CA: ['toronto', 'vancouver', 'montreal'],
   MX: ['mexico city', 'guadalajara', 'manzanillo'],
@@ -75,7 +76,6 @@ const SERVED_UPPERCASE_CODES: Record<string, string[]> = {
 // Alternative names and main cities of frequently requested destinations we do NOT serve.
 const UNSERVED_ALIASES: Record<string, string[]> = {
   PK: ['karachi', 'lahore', 'islamabad', 'rawalpindi', 'faisalabad', 'peshawar', 'multan', 'sialkot', 'quetta', 'gujranwala', 'port qasim', '卡拉奇', '拉合尔', '伊斯兰堡'],
-  SA: ['ksa', 'saudi', 'riyadh', 'jeddah', 'jiddah', 'dammam', 'mecca', 'makkah', 'khobar', '沙特', '利雅得', '吉达', '达曼'],
   NG: ['lagos', 'abuja', 'kano', 'port harcourt', '拉各斯'],
   KE: ['nairobi', 'mombasa'],
   EG: ['cairo'],
