@@ -15,6 +15,9 @@ const nextConfig: NextConfig = {
   // Google rankings and backlinks aren't lost to 404s.
   async redirects() {
     return [
+      // Old site's "home" page (also indexed as /home//) -> homepage.
+      { source: "/home", destination: "/", permanent: true },
+      { source: "/home/:path*", destination: "/", permanent: true },
       { source: "/blog", destination: "/services", permanent: true },
       {
         source: "/air-freight-vs-sea-freight-choosing-the-best-option-for-your-business",
