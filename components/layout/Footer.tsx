@@ -357,6 +357,10 @@ export function Footer() {
               {t("nav.aboutUs")}
             </Link>
             <span>•</span>
+            <Link href="/china-network" className="hover:text-white transition-colors">
+              {t("footer.chinaNetwork")}
+            </Link>
+            <span>•</span>
             <Link href="/contact" className="hover:text-white transition-colors">
               {t("nav.contact")}
             </Link>

@@ -655,6 +655,25 @@ export const seoContent: Record<string, PageContent> = {
       "China Freight Forwarder Address": "Our headquarters and warehouse: Building C, No. 40 Yuesheng 2nd Road, Xinhe Community, Fuhai Street, Bao'an District, Shenzhen, China.",
     },
   },
+  "/china-network": {
+    intro: "",
+    sections: {
+      "A Freight Forwarder in China with Its Own Teams": "Much of what decides whether an import goes smoothly happens before the cargo leaves China: collecting goods from factories, checking cartons and labels, and preparing export documents. JCD Forwarder handles that work through five company-operated locations in Shenzhen, Guangzhou, Yiwu, Foshan and Dongguan, staffed by our own people.\n\nThe team that collects and checks your goods works for the same company that books the freight and answers your messages. So when a supplier is late, a label is wrong or a booking changes, you hear it from us directly.",
+      "Why Local Teams Matter for Importers": "A shipping agent in China is most useful when it is close to your suppliers. Our teams can collect cargo from the factory, confirm that the goods match the order before they are loaded, and sort out problems with the supplier in Chinese the same day, so small issues are fixed before they turn into delays at the port.",
+      "Freight Forwarder Warehouse in China": "Our warehouse is in Bao'an District, Shenzhen, in the same building as our head office. It has about 5,000 m² of leased general logistics space and is run by our own team. Most of our customers' cargo is received, checked, labelled and prepared for export here, close to Shenzhen airport and the Shekou and Yantian container terminals.",
+      "Consolidating Orders from Several Suppliers": "If you buy from several factories, each supplier can deliver to our Shenzhen warehouse. We receive each delivery, count the cartons, check the labels and store the goods free of charge for up to 7 days while the rest arrive. Everything then ships together as one consignment: one booking, one set of export documents and, for LCL sea freight, one charge for the combined volume instead of a separate minimum charge for every supplier.",
+      "How to Send Goods to Our Shenzhen Warehouse": "Tell us which suppliers you are buying from. We send each supplier our warehouse address, your shipping marks and our receiving instructions, or arrange a pickup from the factory. When the goods arrive we confirm the carton count and condition, and photograph anything that looks wrong so you can raise it with the supplier straight away.",
+      "Collecting from Suppliers Beyond Our Five Cities": "Our five locations cover the Pearl River Delta and Yiwu, but your suppliers do not have to be there. We collect from factories across China and ship through seven main origin hubs, including Ningbo, Shanghai, Qingdao and Tianjin, and confirm the pickup details for each supplier before we book the freight.",
+    },
+    faqs: [
+      { q: "Where are JCD Forwarder's offices in China?", a: "We have five company-operated locations in China: Shenzhen (our head office and warehouse), Guangzhou, Yiwu, Foshan and Dongguan. Four of them are in the Pearl River Delta in Guangdong province; Yiwu is in Zhejiang province." },
+      { q: "Does JCD Forwarder have its own warehouse in China?", a: "Yes. Our warehouse in Bao'an District, Shenzhen, has about 5,000 m² of leased general logistics space and is run by our own team. We receive, check, label and consolidate cargo there, with up to 7 days of free storage while orders from different suppliers arrive." },
+      { q: "Is the Shenzhen warehouse a bonded warehouse?", a: "No. It is a general logistics warehouse. Goods are stored there before export, and the export customs declaration is made when the shipment leaves China." },
+      { q: "Can you collect from suppliers outside these five cities?", a: "Yes. We collect from suppliers across China and ship through seven main origin hubs, including Ningbo, Shanghai, Qingdao and Tianjin. Our team confirms the pickup arrangements for each supplier before booking." },
+      { q: "How do I send goods from my supplier to your warehouse?", a: "Send us your supplier's contact details and the order information. We give the supplier our warehouse address, your shipping marks and our receiving instructions, or arrange a pickup from the factory. When the goods arrive, we confirm the carton count and condition." },
+      { q: "Which ports and airports do your locations ship from?", a: "Shenzhen cargo usually sails from Yantian or Shekou, or flies from Shenzhen (SZX) or Hong Kong (HKG). Guangzhou and Foshan cargo uses Nansha port and Guangzhou Baiyun Airport (CAN). Dongguan cargo leaves from Humen, Shekou or Yantian, and Yiwu cargo usually sails from Ningbo-Zhoushan or travels by China-Europe rail." },
+    ],
+  },
   "/routes/shipping-from-china-to-pakistan": {
     intro: "",
     sections: {

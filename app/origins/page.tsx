@@ -51,8 +51,16 @@ export default function OriginsIndexPage() {
             </h1>
 
             <p className="text-base text-slate-300 leading-relaxed">
-              JCD Forwarder maintains dedicated dispatch teams, bonded warehouses, and local pickup drayage fleets across all 7 major Chinese manufacturing and export port clusters.
+              JCD Forwarder collects cargo and ships through all 7 major Chinese manufacturing and export port clusters, with
+              company-operated teams in Shenzhen, Guangzhou, Yiwu, Foshan and Dongguan and a 5,000 m² warehouse in Shenzhen.
             </p>
+            <Link
+              href="/china-network"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-sky-300 hover:text-sky-200 hover:underline"
+            >
+              See our China operations network
+              <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
         </div>
       </section>

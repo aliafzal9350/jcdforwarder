@@ -21,6 +21,7 @@ import {
   Warehouse,
   History,
 } from "lucide-react";
+import { NETWORK_LOCATIONS, NETWORK_CITY_LIST, SHENZHEN_WAREHOUSE_SQM } from "@/data/china-network";
 import { withKeywordSeo } from "@/lib/keyword-seo";
 import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 
@@ -308,6 +309,61 @@ export default function AboutUsPage() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* 3B. CHINA OPERATIONS NETWORK */}
+      <section className="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-5 gap-10 items-center">
+          <div className="lg:col-span-3 space-y-4">
+            <span className="text-xs font-bold text-blue-600 uppercase tracking-wider">
+              China Operations Network
+            </span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
+              Five Company-Operated Locations Across China
+            </h2>
+            <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              JCD Forwarder operates its own locations in {NETWORK_CITY_LIST}. Four are in the Pearl River Delta in
+              Guangdong, close to the ports of Shekou, Yantian and Nansha; the fifth is in Yiwu, Zhejiang, home to the
+              world&apos;s largest small-commodities market. Each is staffed by our own team, so the people who collect and
+              check your goods work for the same company that ships them.
+            </p>
+            <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+              Our head office in Shenzhen sits alongside about {SHENZHEN_WAREHOUSE_SQM.toLocaleString("en-US")} m² of
+              leased general logistics warehouse space, run by our own staff, where cargo from suppliers across China is
+              received, checked and consolidated before export.
+            </p>
+            <Link
+              href="/china-network"
+              className="inline-flex items-center gap-1.5 text-sm font-bold text-blue-600 hover:underline"
+            >
+              <span>Explore our China operations network</span>
+              <ArrowRight className="h-4 w-4" />
+            </Link>
+          </div>
+
+          <ul className="lg:col-span-2 grid grid-cols-2 gap-3">
+            {NETWORK_LOCATIONS.map((l) => (
+              <li
+                key={l.slug}
+                className={`rounded-xl border p-4 ${
+                  l.isHeadquarters
+                    ? "col-span-2 border-orange-200 dark:border-orange-900/60 bg-orange-50 dark:bg-orange-950/30"
+                    : "border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900"
+                }`}
+              >
+                <Link href={`/china-network#location-${l.slug}`} className="group block">
+                  <div className="flex items-center gap-1.5 text-sm font-bold text-slate-900 dark:text-white group-hover:text-blue-600">
+                    <MapPin className={`h-3.5 w-3.5 ${l.isHeadquarters ? "text-orange-600" : "text-blue-600"}`} />
+                    {l.city} <span className="text-xs font-semibold text-slate-400">{l.cityZh}</span>
+                  </div>
+                  <div className="mt-0.5 text-xs text-slate-500 dark:text-slate-400">
+                    {l.isHeadquarters ? `Head office · ${SHENZHEN_WAREHOUSE_SQM.toLocaleString("en-US")} m² warehouse` : `${l.province} province`}
+                  </div>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 

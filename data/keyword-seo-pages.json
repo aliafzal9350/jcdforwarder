@@ -3602,6 +3602,124 @@
     "bodyKeywords": [],
     "faqIdeas": []
   },
+  "/china-network": {
+    "url": "https://jcdforwarder.com/china-network",
+    "type": "Trust / About",
+    "isNew": true,
+    "title": "JCD Forwarder China Operations Network",
+    "description": "JCD Forwarder’s five company-operated locations in China: Shenzhen, Guangzhou, Yiwu, Foshan and Dongguan, with a 5,000 m² Shenzhen warehouse run by our team.",
+    "h1": "Five Company-Operated Locations Across China",
+    "h1Keyword": "freight forwarder in china",
+    "h2": [
+      {
+        "text": "A Freight Forwarder in China with Its Own Teams",
+        "keyword": "freight forwarder in china",
+        "volume": null,
+        "h3": [
+          {
+            "text": "Why Local Teams Matter for Importers",
+            "keyword": "shipping agent in china",
+            "volume": null
+          }
+        ]
+      },
+      {
+        "text": "Freight Forwarder Warehouse in China",
+        "keyword": "freight forwarder warehouse china",
+        "volume": null,
+        "h3": [
+          {
+            "text": "Consolidating Orders from Several Suppliers",
+            "keyword": "freight forwarder consolidation warehouse china",
+            "volume": null
+          },
+          {
+            "text": "How to Send Goods to Our Shenzhen Warehouse",
+            "keyword": "china freight forwarder warehouse",
+            "volume": null
+          }
+        ]
+      },
+      {
+        "text": "Collecting from Suppliers Beyond Our Five Cities",
+        "keyword": "find shipping agent in china",
+        "volume": 150,
+        "h3": []
+      }
+    ],
+    "h3Extra": [
+      {
+        "text": "Shenzhen: Head Office and 5,000 m² Warehouse",
+        "keyword": "freight forwarder in shenzhen china",
+        "volume": 20
+      },
+      {
+        "text": "Guangzhou: Wholesale Markets, Nansha Port and Baiyun Airport",
+        "keyword": "freight forwarder in guangzhou china",
+        "volume": null
+      },
+      {
+        "text": "Yiwu: Small Commodities from the Yiwu Market",
+        "keyword": "china yiwu shipping agent",
+        "volume": null
+      },
+      {
+        "text": "Foshan: Furniture, Ceramics and Home Appliances",
+        "keyword": "freight forwarder foshan china",
+        "volume": null
+      },
+      {
+        "text": "Dongguan: Electronics and Manufacturing",
+        "keyword": "freight forwarder dongguan china",
+        "volume": null
+      }
+    ],
+    "internalLinks": [
+      {
+        "anchor": "Sea Freight from China to USA",
+        "href": "/routes/shipping-from-china-to-usa"
+      },
+      {
+        "anchor": "Sea Freight from China to UK",
+        "href": "/routes/shipping-from-china-to-uk"
+      },
+      {
+        "anchor": "Sea Freight from China to Germany",
+        "href": "/routes/shipping-from-china-to-germany"
+      },
+      {
+        "anchor": "Amazon FBA First-Leg Shipping",
+        "href": "/services/amazon-fba-logistics"
+      },
+      {
+        "anchor": "About JCD Forwarder",
+        "href": "/about-us"
+      }
+    ],
+    "bodyKeywords": [
+      "freight forwarder shenzhen",
+      "shenzhen freight forwarder company",
+      "shenzhen international freight forwarder",
+      "freight forwarder guangzhou china",
+      "freight forwarder yiwu china",
+      "freight forwarder foshan china",
+      "freight forwarder dongguan china",
+      "china freight forwarder warehouse",
+      "freight forwarder consolidation warehouse china",
+      "shipping agent in china",
+      "find shipping agent in china",
+      "china shipping agent"
+    ],
+    "faqIdeas": [
+      "where are jcd forwarder offices in china",
+      "does jcd forwarder have its own warehouse in china",
+      "is the shenzhen warehouse bonded",
+      "can you collect from suppliers outside these cities",
+      "how do i send goods to your warehouse",
+      "which ports do your locations ship from"
+    ],
+    "note": "Added 2026-11-16. Keywords and volumes are reused from this Semrush keyword map; the Semrush API had 0 units that day, so re-check volumes when credits are available. The hero, map, city cards (h3Extra) and warehouse section are rendered by app/china-network/page.tsx from data/china-network.ts; KeywordSeoContent renders the h2 sections and FAQs."
+  },
   "/routes/shipping-from-china-to-pakistan": {
     "url": "https://jcdforwarder.com/routes/shipping-from-china-to-pakistan",
     "type": "New Country Route",

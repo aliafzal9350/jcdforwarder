@@ -133,11 +133,12 @@ export const en = {
     hqOffice: "Shenzhen HQ Office",
     warehouseBase: "Shenzhen Warehouse Base:",
     warehouseDesc:
-      "5,000 m² bonded consolidation center in Bao'an Xinhe with free 7-day storage, FNSKU labeling, and EPAL palletizing.",
+      "About 5,000 m² general logistics warehouse in Bao'an Xinhe, run by our own team, with free 7-day storage, FNSKU labeling, and EPAL palletizing.",
     allRightsReserved: "All Rights Reserved.",
     licenseFiling: "NVOCC License Filing:",
     registeredIn: "Registered in Shenzhen, Guangdong, China.",
     customsCompliance: "Customs Compliance",
+    chinaNetwork: "China Network",
     privacyPolicy: "Privacy Policy",
     cookieSettings: "Privacy and cookie settings",
     alibabaStore: "Alibaba Store",

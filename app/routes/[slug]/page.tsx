@@ -19,6 +19,7 @@ import {
 import { DownloadCatalogButton } from '@/components/routes/DownloadCatalogButton';
 import KeywordSeoContent from '@/components/seo/KeywordSeoContent';
 import PageGuide from '@/components/guide/PageGuide';
+import ChinaNetworkCallout from '@/components/china-network/ChinaNetworkCallout';
 import { getGuide } from '@/data/guides';
 import {
   getKeywordSeo,
@@ -427,6 +428,14 @@ export default async function RoutePage({ params }: RoutePageProps) {
             })}
           </div>
         </section>
+
+        {/* SECTION 1B: CHINA OPERATIONS NETWORK (US, UK and European sea freight routes) */}
+        {(route.code === 'US' || route.region === 'Europe') && (
+          <ChinaNetworkCallout
+            context="sea"
+            countryName={['US', 'GB', 'NL', 'CZ'].includes(route.code) ? `the ${route.name}` : route.name}
+          />
+        )}
 
         {/* SECTION 2: PORT & AIRPORT MATRIX */}
         <section className="bg-slate-100/70 dark:bg-slate-900/50 py-16 border-y border-slate-200 dark:border-slate-800">

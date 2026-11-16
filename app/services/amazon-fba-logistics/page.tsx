@@ -5,6 +5,7 @@ import Link from "next/link";
 import { SITE_CONFIG, getWhatsAppUrl } from "@/data/siteConfig";
 import { useQuoteModal } from "@/components/quote/QuoteModalContext";
 import { JsonLd, createBreadcrumbSchema } from "@/components/seo/JsonLd";
+import ChinaNetworkCallout from "@/components/china-network/ChinaNetworkCallout";
 import {
   Box,
   ShieldCheck,
@@ -318,6 +319,9 @@ export default function AmazonFbaLogisticsPage() {
           ))}
         </div>
       </section>
+
+      {/* 4B. CHINA OPERATIONS NETWORK */}
+      <ChinaNetworkCallout context="fba" />
 
       {/* 5. CALL TO ACTION */}
       <section className="py-16 bg-slate-900 text-white">
