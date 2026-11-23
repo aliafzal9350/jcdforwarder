@@ -312,9 +312,9 @@ export default async function RoutePage({ params }: RoutePageProps) {
                   <div className="flex items-start gap-3">
                     <Building2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                     <div>
-                      <span className="font-semibold text-white">HQ & Inspection Center:</span>
+                      <span className="font-semibold text-white">Shenzhen HQ & Warehouse:</span>
                       <div className="text-slate-400 text-[11px] mt-0.5">
-                        Building C, Xinhe Community, Bao&apos;an, Shenzhen (5,000+ m²)
+                        Building C, Xinhe Community, Bao&apos;an, Shenzhen (5,000 m² leased general logistics warehouse)
                       </div>
                     </div>
                   </div>
@@ -735,8 +735,9 @@ export default async function RoutePage({ params }: RoutePageProps) {
               Ready to Ship from China to {route.name}?
             </h2>
             <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto">
-              Get an accurate, all-inclusive DDP freight rate within 2 hours. Free 7-day storage at our 5,000+ m²
-              Shenzhen facility, 100% carton inspection, and dedicated cargo tracking.
+              Get an accurate, all-inclusive DDP freight rate within 2 hours. Free 7-day storage at our 5,000 m² leased
+              general logistics warehouse in Shenzhen, operated by our own team, plus 100% carton inspection and dedicated
+              cargo tracking.
             </p>
             <div className="flex flex-wrap justify-center gap-4 pt-2">
               <a

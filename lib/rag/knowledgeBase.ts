@@ -37,7 +37,7 @@ const COMPANY_CHUNKS: KnowledgeChunk[] = [
     title: 'JCD Forwarder Corporate Identity & Legal Credentials',
     keywords: ['company', 'who are you', 'license', 'nvocc', 'address', 'location', 'shenzhen', 'alibaba', 'phone', 'whatsapp', 'email', 'contact', 'david', 'reputation'],
     content: `Shenzhen Jiechengda International Freight Forwarding Co., Ltd. (JCD Forwarder) is a licensed NVOCC (Non-Vessel Operating Common Carrier, License: ${credentials.nvoccLicenseNumber}, issued by ${credentials.licensingBody}), established ${credentials.establishedDate}.
-• Headquarters & warehouse: ${SITE_CONFIG.facility.hqAddressEn} (${WAREHOUSE_AREA} inspection & consolidation warehouse).
+• Headquarters & warehouse: ${SITE_CONFIG.facility.hqAddressEn} (${WAREHOUSE_AREA} leased general logistics warehouse, not bonded, operated by JCD Forwarder's own team).
 • 24/7 Dispatch Hotline & WhatsApp: ${contact.phoneDisplay}
 • Official Quotation Desk: ${contact.email}
 • Verified Alibaba Store: ${socials.alibabaTrustPass} (${metrics.alibabaRating}/5.0 rating across ${metrics.alibabaReviewCount}+ verified reviews, ${metrics.onTimeDispatchRate} on-time dispatch).
@@ -52,7 +52,7 @@ const COMPANY_CHUNKS: KnowledgeChunk[] = [
     category: 'service',
     title: 'Free 7-Day Multi-Supplier Warehouse Consolidation in Shenzhen',
     keywords: ['consolidation', 'multi supplier', 'free warehouse', 'storage', 'combine cartons', 'repackaging', 'inspection', 'labeling', 'factory pickup', 'warehouse', 'warehouse size', 'how big', 'sqm', 'm2', 'square meters', 'facility'],
-    content: `JCD Forwarder provides 7 days of complimentary warehousing and multi-factory consolidation at our ${WAREHOUSE_AREA} inspection & consolidation warehouse in Bao'an District, Shenzhen:
+    content: `JCD Forwarder provides 7 days of complimentary warehousing and multi-factory consolidation at our ${WAREHOUSE_AREA} leased general logistics warehouse in Bao'an District, Shenzhen, operated by our own team:
 • Importers can order goods from multiple Chinese suppliers (e.g. Shenzhen electronics, Yiwu accessories, Ningbo hardware, Guangzhou apparel) and ship them to our facility.
 • Services included: Free receiving, barcode scanning, external carton damage inspection, photo verification, unboxing, repacking into unified master cartons, palletizing (EPAL / GMA standards), and custom export labeling / Amazon FNSKU stickering.
 • Benefit: Merging 5 smaller shipments into a single FCL container or consolidated air pallet saves between 30% and 55% in international freight and destination port clearance charges.`,
@@ -248,7 +248,7 @@ const ORIGIN_CHUNKS: KnowledgeChunk[] = ORIGIN_HUBS.map((hub) => {
     content: `Export Operations from ${hub.name} (${hub.chineseName}), ${hub.province}:
 • Specialization & Product Focus: ${(hub.manufacturingIndustries || []).join(', ')}.
 • Major Terminals: Seaport ${primarySeaport ? `${primarySeaport.name} (${primarySeaport.code})` : 'Regional Port'} | Airport ${primaryAirport ? `${primaryAirport.name} (${primaryAirport.code})` : 'Regional Airport'}.
-• Local Consolidation Facility: ${hub.facilityAddress || 'JCD Warehouse Network'}.
+• Consolidation: ${hub.facilityAddress ? `JCD warehouse at ${hub.facilityAddress}` : "cargo is consolidated at JCD's Shenzhen warehouse (JCD has no warehouse in this city)"}.
 • Factory Pickup Coverage: ${(hub.pickup?.coveredDistrictsAndCities || []).join(', ')}.
 • JCD Operations: Daily supplier pickups, barcode scanning, pallet consolidation, and direct export customs declarations.`,
     suggestedAction: {

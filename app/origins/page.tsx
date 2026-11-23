@@ -46,7 +46,7 @@ export default function OriginsIndexPage() {
             <h1 className="text-4xl sm:text-5xl font-black tracking-tight leading-tight">
               Chinese Origin Hubs &amp; <br />
               <span className="text-sky-400">
-                Port Consolidation Bases
+                Export Gateways
               </span>
             </h1>
 

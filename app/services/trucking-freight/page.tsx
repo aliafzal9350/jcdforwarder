@@ -135,7 +135,7 @@ export default function TruckingFreightPage() {
     {
       step: "04",
       title: "Hub Consolidation or Port Gate-In",
-      description: "Cargo is received at JCD's consolidation warehouse for secondary palletizing or delivered directly to the designated maritime container freight station (CFS) or rail terminal.",
+      description: "Cargo is received at JCD's Shenzhen warehouse for secondary palletizing or delivered directly to the designated maritime container freight station (CFS) or rail terminal.",
     },
   ];
 

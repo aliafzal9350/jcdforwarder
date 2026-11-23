@@ -134,7 +134,7 @@ export const zh: TranslationDictionary = {
     hqOffice: "深圳总部办公室",
     warehouseBase: "深圳集运中心仓:",
     warehouseDesc:
-      "位于深圳宝安新和，约5000㎡通用物流仓库，由自有团队运营，提供7天免费仓储、FNSKU贴标分拣与EPAL标准化打托服务。",
+      "深圳5,000㎡租赁通用物流仓库，由捷诚达自有团队运营",
     allRightsReserved: "版权所有。",
     licenseFiling: "无船承运人备案编号:",
     registeredIn: "注册地：中国广东省深圳市。",

@@ -622,7 +622,7 @@ export default function HomePage() {
                 </div>
                 <div className="flex items-start gap-2">
                   <Building2 className="h-4 w-4 text-blue-600 shrink-0 mt-0.5" />
-                  <span><strong>Warehouse Facilities:</strong> About 5,000 m² general logistics warehouse run by our own team, with 7-day free staging, automated barcode sorting, and EPAL pallet wrapping</span>
+                  <span><strong>Warehouse Facilities:</strong> 5,000 m² Leased General Logistics Warehouse in Shenzhen, Operated by JCD Forwarder&apos;s Own Team, with 7-day free staging, automated barcode sorting, and EPAL pallet wrapping</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <MapPin className="h-4 w-4 text-blue-600 shrink-0 mt-0.5" />

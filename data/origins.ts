@@ -75,7 +75,7 @@ export const ORIGIN_HUBS: OriginHub[] = [
       lng: 113.8219,
     },
     overview:
-      "As JCD Forwarder's operational headquarters and flagship logistics base, Shenzhen houses our 5,000+ m² dedicated inspection, devanning, and palletizing warehouse. Positioned minutes from Bao'an International Airport and Hong Kong border crossings, Shenzhen serves as the premier global gateway for high-tech electronics, UN38.3 lithium battery cargo, and express Amazon FBA consolidation.",
+      "As JCD Forwarder's operational headquarters and flagship logistics base, Shenzhen houses our 5,000 m² leased general logistics warehouse, operated by JCD Forwarder's own team, where cargo is inspected, devanned and palletized. Positioned minutes from Bao'an International Airport and Hong Kong border crossings, Shenzhen serves as the premier global gateway for high-tech electronics, UN38.3 lithium battery cargo, and express Amazon FBA consolidation.",
     seaports: [
       {
         name: 'Yantian International Container Terminals (YICT)',
@@ -123,7 +123,7 @@ export const ORIGIN_HUBS: OriginHub[] = [
         features: [
           'Comprehensive global cargo freighter network',
           'Direct scheduled flights to North America and Europe',
-          'Express bonded logistics center adjacent to JCD HQ',
+          "About 12 km from JCD's head office and warehouse in Bao'an",
         ],
         batteryCargoApproved: true,
       },
@@ -172,7 +172,7 @@ export const ORIGIN_HUBS: OriginHub[] = [
       'Precision telecommunication equipment',
     ],
     operationalAdvantages: [
-      'Direct company-owned 5,000 m² inspection and consolidation facility',
+      "5,000 m² Leased General Logistics Warehouse in Shenzhen, Operated by JCD Forwarder's Own Team",
       '4.7/5.0 Alibaba TrustPass rating with 48+ audited reviews',
       'Licensed NVOCC carrier status (GD20240307220907)',
       'Direct cross-border pure battery export channel via Hong Kong (HKG)',
@@ -512,7 +512,7 @@ export const ORIGIN_HUBS: OriginHub[] = [
       fleetTypes: ['Box Trucks', 'Air-Ride Suspension Trucks', '40HQ Container Drayage Trucks'],
       consolidationServices: [
         'Cleanroom palletizing for precision electronics & optics',
-        'Bonded consolidation inside Waigaoqiao & Yangshan Free Trade Zones',
+        'Port CFS consolidation at the Waigaoqiao & Yangshan terminals',
         'Customs ATA Carnet & high-value equipment declaration',
       ],
     },

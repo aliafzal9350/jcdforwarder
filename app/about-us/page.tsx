@@ -28,7 +28,7 @@ import KeywordSeoContent from "@/components/seo/KeywordSeoContent";
 export const metadata: Metadata = withKeywordSeo("/about-us", {
   title: { absolute: "About Us | Shenzhen Jiechengda International Freight Forwarding Co., Ltd." },
   description:
-    "Learn about JCD Forwarder (Shenzhen Jiechengda), founded in 2015. Verified NVOCC License GD20240307220907, 5,000 m² Shenzhen consolidation warehouse, 300,000+ shipments delivered worldwide.",
+    "Learn about JCD Forwarder (Shenzhen Jiechengda), founded in 2015. Verified NVOCC License GD20240307220907, 5,000 m² leased general logistics warehouse in Shenzhen, 300,000+ shipments delivered worldwide.",
   alternates: {
     canonical: `${SITE_CONFIG.url}/about-us`,
   },
@@ -238,7 +238,7 @@ export default function AboutUsPage() {
                 Operational Headquarters
               </div>
               <h2 className="text-3xl font-extrabold text-slate-900 dark:text-white">
-                5,000+ m² Dedicated Shenzhen Consolidation Warehouse
+                5,000 m² Leased General Logistics Warehouse in Shenzhen, Operated by JCD Forwarder&apos;s Own Team
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
                 Located in the Xinhe industrial corridor of Bao&apos;an District, Shenzhen, our facility operates 24/7 receiving supplier cargo from all over Guangdong, Zhejiang, and Jiangsu.
@@ -275,7 +275,7 @@ export default function AboutUsPage() {
                 <div className="flex justify-between p-3 rounded-lg bg-slate-50 dark:bg-slate-800">
                   <span className="text-slate-500">Total Enclosed Area:</span>
                   <strong className="text-slate-900 dark:text-white">
-                    5,000+ m² (Entire Building C)
+                    5,000 m² (leased, entire Building C)
                   </strong>
                 </div>
 

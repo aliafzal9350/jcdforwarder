@@ -133,7 +133,7 @@ export const en = {
     hqOffice: "Shenzhen HQ Office",
     warehouseBase: "Shenzhen Warehouse Base:",
     warehouseDesc:
-      "About 5,000 m² general logistics warehouse in Bao'an Xinhe, run by our own team, with free 7-day storage, FNSKU labeling, and EPAL palletizing.",
+      "5,000 m² Leased General Logistics Warehouse in Shenzhen, Operated by JCD Forwarder's Own Team",
     allRightsReserved: "All Rights Reserved.",
     licenseFiling: "NVOCC License Filing:",
     registeredIn: "Registered in Shenzhen, Guangdong, China.",
