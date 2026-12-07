@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SITE_CONFIG } from "@/data/siteConfig";
+import { withMetaOverride } from "@/lib/meta-overrides";
 
 interface BuildMetadataOptions {
   title: string;
@@ -23,7 +24,7 @@ const OG_IMAGE = { url: `${SITE_CONFIG.url}/images/og-default.jpg`, width: 1200,
  */
 export function buildMetadata({ title, description, path, absoluteTitle }: BuildMetadataOptions): Metadata {
   const url = `${SITE_CONFIG.url}${path}`;
-  return {
+  return withMetaOverride(path, {
     title: absoluteTitle ? { absolute: title } : title,
     description,
     alternates: { canonical: url },
@@ -41,5 +42,5 @@ export function buildMetadata({ title, description, path, absoluteTitle }: Build
       description,
       images: [OG_IMAGE.url],
     },
-  };
+  });
 }

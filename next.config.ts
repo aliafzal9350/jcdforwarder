@@ -1,6 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Inline the (small, Tailwind) CSS into the HTML so it isn't a render-blocking request
+  // (PageSpeed "Render-blocking requests").
+  experimental: {
+    inlineCss: true,
+  },
+
   // 3D models are versioned via a ?v= query string in the code, so they can cache for a year.
   async headers() {
     return [

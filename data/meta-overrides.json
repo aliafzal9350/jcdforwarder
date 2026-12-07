@@ -1,0 +1,306 @@
+{
+  "/": {
+    "title": "China Freight Forwarder & Shipping Agent | JCD Forwarder",
+    "description": "Shenzhen-based freight forwarder handling air, sea, rail, express and DDP shipping from China for importers and Amazon sellers. Request a quote."
+  },
+  "/routes": {
+    "title": "Shipping Routes from China to 44 Countries | JCD Forwarder",
+    "description": "Browse our shipping routes from China to North America, Europe, the Middle East and Asia-Pacific, with air, sea, rail and DDP options by destination."
+  },
+  "/origins": {
+    "title": "China Origin Hubs: Shenzhen to Tianjin | JCD Forwarder",
+    "description": "See the China cities we ship from, including Shenzhen, Guangzhou, Yiwu, Ningbo, Shanghai, Qingdao and Tianjin, and the services offered at each."
+  },
+  "/services": {
+    "title": "Freight Forwarding Services from China | JCD Forwarder",
+    "description": "Explore our freight services from China: air, sea FCL/LCL, rail, trucking, express courier, DDP and Amazon FBA logistics. Compare options for your cargo."
+  },
+  "/tools": {
+    "title": "Free Shipping & Logistics Tools | JCD Forwarder",
+    "description": "Free online shipping tools: volumetric and container loading calculators, HS code lookup, Incoterms guide, invoice and packing list generators and more."
+  },
+  "/about-us": {
+    "title": "About Us | Shenzhen Freight Forwarder Since 2015 | JCD",
+    "description": "Learn about JCD Forwarder (Shenzhen Jiechengda), a licensed NVOCC founded in 2015 that helps businesses ship goods from China worldwide."
+  },
+  "/contact": {
+    "title": "Contact Us & Request a Shipping Quote | JCD Forwarder",
+    "description": "Contact JCD Forwarder to discuss your shipment from China. Share your cargo details and destination and our team will reply with a quote."
+  },
+  "/privacy-policy": {
+    "title": "Privacy Policy | JCD Forwarder",
+    "description": "Read the JCD Forwarder privacy policy to learn what personal data we collect, how we use and store it, and the choices available to you."
+  },
+  "/services/air-freight": {
+    "title": "Air Freight from China | Airport & Door Delivery | JCD",
+    "description": "Air freight from China for urgent or high-value cargo, with airport-to-airport and door-to-door options. Learn how it works and request a quote."
+  },
+  "/services/sea-freight-fcl-lcl": {
+    "title": "Sea Freight from China | FCL & LCL Shipping | JCD",
+    "description": "Ship full containers (FCL) or shared loads (LCL) by sea from major China ports. Compare container options, transit factors and request a quote."
+  },
+  "/services/rail-freight": {
+    "title": "China–Europe Rail Freight | FCL & LCL by Train | JCD",
+    "description": "Rail freight from China to Europe as a middle option between air and sea. See how train shipping works, routes served and cargo considerations."
+  },
+  "/services/ddp-shipping": {
+    "title": "DDP Shipping from China | Duties & Taxes Included | JCD",
+    "description": "DDP (Delivered Duty Paid) shipping from China, where duties and import taxes are arranged within the quote. Learn how DDP works and who it suits."
+  },
+  "/services/trucking-freight": {
+    "title": "Trucking Freight in China & Cross-Border | FTL/LTL | JCD",
+    "description": "Inland and cross-border trucking for pickups from suppliers, port transfers and road freight. Learn about FTL and LTL trucking options from China."
+  },
+  "/services/express-courier": {
+    "title": "Express Courier from China | DHL, FedEx & UPS | JCD",
+    "description": "Send samples and small parcels from China via DHL, FedEx and UPS. Compare express courier options and request a quote for your package."
+  },
+  "/services/amazon-fba-logistics": {
+    "title": "Amazon FBA Shipping from China | Prep & Delivery | JCD",
+    "description": "Ship inventory from China to Amazon FBA warehouses by air, sea or express, with labeling and prep support. Learn the process and request a quote."
+  },
+  "/tools/volumetric-calculator": {
+    "title": "Volumetric Weight Calculator (Air & Express) | JCD",
+    "description": "Calculate volumetric (dimensional) weight and chargeable weight for air freight and express shipments. Enter carton size and weight. Free to use."
+  },
+  "/tools/tracking": {
+    "title": "Shipment Tracking | Track Your Cargo | JCD Forwarder",
+    "description": "Track your JCD Forwarder shipment online. Enter your tracking or reference number to view the latest status updates for your cargo."
+  },
+  "/tools/container-loading-calculator": {
+    "title": "Container Loading Calculator (20ft, 40ft, 40HQ) | JCD",
+    "description": "Estimate how many cartons fit in a 20ft, 40ft or 40HQ container. Enter carton dimensions to plan your load and compare container sizes. Free tool."
+  },
+  "/tools/flight-route-calculator": {
+    "title": "Flight Route & Air Distance Calculator | JCD",
+    "description": "Calculate the air distance and view flight routes between airports. A free tool to help plan air freight shipments from China."
+  },
+  "/tools/shipping-unit-converter": {
+    "title": "Shipping Unit Converter: CBM, kg, lbs & More | JCD",
+    "description": "Convert common shipping units, including CBM to cubic feet, kg to lbs and cm to inches. A free converter for freight and packing calculations."
+  },
+  "/tools/china-hs-code": {
+    "title": "China HS Code Lookup | Find Product Codes | JCD",
+    "description": "Search China HS codes by product name or number to help classify goods for export. A free reference tool; confirm final codes with customs."
+  },
+  "/tools/proforma-invoice-generator": {
+    "title": "Free Proforma Invoice Generator for Export | JCD",
+    "description": "Create a proforma invoice online for international shipments. Add buyer, seller and product details, then download your document. Free to use."
+  },
+  "/tools/packing-list-generator": {
+    "title": "Free Packing List Generator for Shipping | JCD",
+    "description": "Create a packing list for your export shipment online. Enter cartons, weights and dimensions, then download a ready-to-use document. Free tool."
+  },
+  "/tools/seaports": {
+    "title": "World Seaports Directory & Port Codes | JCD",
+    "description": "Browse major seaports worldwide with port codes and locations. A free reference for planning sea freight routes from China."
+  },
+  "/tools/incoterms": {
+    "title": "Incoterms 2020 Guide: EXW, FOB, CIF, DDP | JCD",
+    "description": "Understand Incoterms 2020 rules such as EXW, FOB, CIF and DDP, including who handles costs, risk and paperwork at each stage. Free guide."
+  },
+  "/origins/shipping-from-shenzhen": {
+    "title": "Shipping from Shenzhen, China | Sea, Air & DDP | JCD",
+    "description": "Ship goods from Shenzhen via Yantian and Shekou ports and Shenzhen airport. Sea, air, rail and DDP options for electronics and consumer goods. Request a quote."
+  },
+  "/origins/shipping-from-guangzhou": {
+    "title": "Shipping from Guangzhou, China | Sea, Air & DDP | JCD",
+    "description": "Ship goods from Guangzhou via Nansha port and Baiyun airport. Sea, air, rail and DDP options for apparel, furniture and general goods. Request a quote."
+  },
+  "/origins/shipping-from-yiwu": {
+    "title": "Shipping from Yiwu, China | Sea, Air & DDP | JCD",
+    "description": "Ship goods from Yiwu via road and rail links to Ningbo and Shanghai. Sea, air, rail and DDP options for small commodities and mixed orders. Request a quote."
+  },
+  "/origins/shipping-from-ningbo": {
+    "title": "Shipping from Ningbo, China | Sea, Air & DDP | JCD",
+    "description": "Ship goods from Ningbo via Ningbo-Zhoushan port. Sea, air, rail and DDP options for FCL and LCL sea freight. Request a quote."
+  },
+  "/origins/shipping-from-shanghai": {
+    "title": "Shipping from Shanghai, China | Sea, Air & DDP | JCD",
+    "description": "Ship goods from Shanghai via Yangshan port and Pudong airport. Sea, air, rail and DDP options for sea, air and rail shipments. Request a quote."
+  },
+  "/origins/shipping-from-qingdao": {
+    "title": "Shipping from Qingdao, China | Sea, Air & DDP | JCD",
+    "description": "Ship goods from Qingdao via Qingdao port. Sea, air, rail and DDP options for sea freight from northern China. Request a quote."
+  },
+  "/origins/shipping-from-tianjin": {
+    "title": "Shipping from Tianjin, China | Sea, Air & DDP | JCD",
+    "description": "Ship goods from Tianjin via Tianjin port. Sea, air, rail and DDP options for shipments from northern China and the Beijing area. Request a quote."
+  },
+  "/routes/shipping-from-china-to-usa": {
+    "title": "Shipping from China to USA | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to US, serving LA, Long Beach, New York and other US ports. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-canada": {
+    "title": "Shipping from China to Canada | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Canada, serving Vancouver, Toronto and Montreal. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-mexico": {
+    "title": "Shipping from China to Mexico | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Mexico, serving Manzanillo, Lázaro Cárdenas and Mexico City. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-uk": {
+    "title": "Shipping from China to UK | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to the UK, serving Felixstowe, Southampton and London. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-germany": {
+    "title": "Shipping from China to Germany | Sea, Air, Rail & DDP | JCD",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to Germany, serving Hamburg, Bremerhaven and rail to Duisburg. Request a quote."
+  },
+  "/routes/shipping-from-china-to-france": {
+    "title": "Shipping from China to France | Sea, Air, Rail & DDP | JCD",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to France, serving Le Havre, Marseille and Paris. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-netherlands": {
+    "title": "Shipping from China to Netherlands | Sea, Air, Rail & DDP",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to the Netherlands, serving Rotterdam and Amsterdam. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-belgium": {
+    "title": "Shipping from China to Belgium | Sea, Air, Rail & DDP | JCD",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to Belgium, serving Antwerp and Brussels. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-austria": {
+    "title": "Shipping from China to Austria | Sea, Air, Rail & DDP | JCD",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to Austria, serving Vienna via European ports and rail. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-ireland": {
+    "title": "Shipping from China to Ireland | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Ireland, serving Dublin and Cork. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-luxembourg": {
+    "title": "Shipping from China to Luxembourg | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Luxembourg, serving Luxembourg via Antwerp, Rotterdam and air cargo. Request a quote."
+  },
+  "/routes/shipping-from-china-to-denmark": {
+    "title": "Shipping from China to Denmark | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Denmark, serving Aarhus and Copenhagen. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-sweden": {
+    "title": "Shipping from China to Sweden | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Sweden, serving Gothenburg and Stockholm. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-norway": {
+    "title": "Shipping from China to Norway | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Norway, serving Oslo and other Norwegian ports. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-finland": {
+    "title": "Shipping from China to Finland | Sea, Air, Rail & DDP | JCD",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to Finland, serving Helsinki and Kotka. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-estonia": {
+    "title": "Shipping from China to Estonia | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Estonia, serving Tallinn. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-lithuania": {
+    "title": "Shipping from China to Lithuania | Sea, Air, Rail & DDP",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to Lithuania, serving Klaipėda and Vilnius. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-poland": {
+    "title": "Shipping from China to Poland | Sea, Air, Rail & DDP | JCD",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to Poland, serving Gdańsk and rail to Małaszewicze. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-czech-republic": {
+    "title": "Shipping from China to Czech Republic | Sea, Air, Rail & DDP",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to the Czech Republic, serving Prague via European ports and rail. Request a quote."
+  },
+  "/routes/shipping-from-china-to-slovakia": {
+    "title": "Shipping from China to Slovakia | Sea, Air, Rail & DDP | JCD",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to Slovakia, serving Bratislava via European ports and rail. Request a quote."
+  },
+  "/routes/shipping-from-china-to-hungary": {
+    "title": "Shipping from China to Hungary | Sea, Air, Rail & DDP | JCD",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to Hungary, serving Budapest via European ports and rail. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-romania": {
+    "title": "Shipping from China to Romania | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Romania, serving Constanța and Bucharest. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-bulgaria": {
+    "title": "Shipping from China to Bulgaria | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Bulgaria, serving Varna, Burgas and Sofia. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-croatia": {
+    "title": "Shipping from China to Croatia | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Croatia, serving Rijeka and Zagreb. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-spain": {
+    "title": "Shipping from China to Spain | Sea, Air, Rail & DDP | JCD",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to Spain, serving Valencia, Barcelona and Madrid. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-italy": {
+    "title": "Shipping from China to Italy | Sea, Air, Rail & DDP | JCD",
+    "description": "Compare sea, air, rail, express and DDP shipping from China to Italy, serving Genoa, La Spezia and Milan. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-portugal": {
+    "title": "Shipping from China to Portugal | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Portugal, serving Lisbon, Sines and Leixões. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-greece": {
+    "title": "Shipping from China to Greece | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Greece, serving Piraeus and Thessaloniki. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-cyprus": {
+    "title": "Shipping from China to Cyprus | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Cyprus, serving Limassol. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-malta": {
+    "title": "Shipping from China to Malta | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Malta, serving Marsaxlokk and Valletta. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-uae": {
+    "title": "Shipping from China to UAE | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to the UAE, serving Jebel Ali, Dubai and Abu Dhabi. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-saudi-arabia": {
+    "title": "Shipping from China to Saudi Arabia | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Saudi Arabia, serving Jeddah, Dammam and Riyadh. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-bahrain": {
+    "title": "Shipping from China to Bahrain | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Bahrain, serving Khalifa Bin Salman port. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-australia": {
+    "title": "Shipping from China to Australia | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Australia, serving Sydney, Melbourne and Brisbane. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-japan": {
+    "title": "Shipping from China to Japan | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Japan, serving Tokyo, Yokohama and Osaka. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-south-korea": {
+    "title": "Shipping from China to South Korea | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to South Korea, serving Busan and Incheon. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-singapore": {
+    "title": "Shipping from China to Singapore | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Singapore, serving Singapore port and Changi airport. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-malaysia": {
+    "title": "Shipping from China to Malaysia | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Malaysia, serving Port Klang and Penang. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-thailand": {
+    "title": "Shipping from China to Thailand | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Thailand, serving Laem Chabang and Bangkok. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-philippines": {
+    "title": "Shipping from China to Philippines | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to the Philippines, serving Manila and Cebu. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-vietnam": {
+    "title": "Shipping from China to Vietnam | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Vietnam, serving Hai Phong, Ho Chi Minh City and road crossings. Request a quote."
+  },
+  "/routes/shipping-from-china-to-india": {
+    "title": "Shipping from China to India | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to India, serving Nhava Sheva, Chennai and Mundra. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-bangladesh": {
+    "title": "Shipping from China to Bangladesh | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to Bangladesh, serving Chittagong and Dhaka. See transit factors and request a quote."
+  },
+  "/routes/shipping-from-china-to-bahamas": {
+    "title": "Shipping from China to Bahamas | Sea, Air & DDP | JCD",
+    "description": "Compare sea, air, express and DDP shipping from China to the Bahamas, serving Nassau and Freeport. See transit factors and request a quote."
+  }
+}

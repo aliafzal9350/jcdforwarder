@@ -54,9 +54,11 @@ export function GlobalRouteNetwork({ className }: { className?: string }) {
         </g>
       ))}
 
+      {/* Moving dots on desktop only: on phones these SVG animations, under the hero's CSS mask,
+          repainted the whole hero every frame (PageSpeed: style/layout + rendering time). */}
       {!reducedMotion &&
         ROUTES.map((route, i) => (
-          <circle key={i} r="2.5" className="fill-white">
+          <circle key={i} r="2.5" className="fill-white max-lg:hidden">
             <animateMotion
               path={route.d}
               dur={`${route.duration}s`}

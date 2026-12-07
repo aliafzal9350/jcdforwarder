@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import pages from "@/data/keyword-seo-pages.json";
 import { buildMetadata } from "@/lib/seo";
+import { withMetaOverride } from "@/lib/meta-overrides";
 import { seoContent } from "@/lib/keyword-seo-content";
 
 export type Heading = { text: string; keyword: string; volume: number | null };
@@ -68,13 +69,14 @@ export function withKeywordSeo(path: string, base: Metadata): Metadata {
   const { keywords: _unused, ...rest } = base;
   void _unused;
   const p = getKeywordSeo(path);
-  if (!p) return rest;
-  return {
+  if (!p) return withMetaOverride(path, rest);
+  // The meta-tag sheet (lib/meta-overrides.ts) is applied last, so it wins over the keyword-map title.
+  return withMetaOverride(path, {
     ...rest,
     title: { absolute: p.title },
     ...(rest.openGraph ? { openGraph: { ...rest.openGraph, title: p.title } } : {}),
     ...(rest.twitter ? { twitter: { ...rest.twitter, title: p.title } } : {}),
-  };
+  });
 }
 
 /**

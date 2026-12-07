@@ -1,8 +1,11 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import { useDeferredMount } from "@/hooks/useDeferredMount";
 
-// Nothing is shown until 7-9s after load, so keep its JS out of the initial bundle.
-const ActivityToast = dynamic(() => import("./ActivityToast").then((mod) => mod.ActivityToast), { ssr: false });
+// Nothing is shown until a few seconds after load, so its JS is fetched only once the page is idle.
+const ActivityToastInner = dynamic(() => import("./ActivityToast").then((mod) => mod.ActivityToast), { ssr: false });
 
-export { ActivityToast };
+export function ActivityToast() {
+  return useDeferredMount(2500) ? <ActivityToastInner /> : null;
+}

@@ -161,7 +161,7 @@ export default function HomePage() {
       <Hero />
 
       {/* 2. CORE FREIGHT SERVICES OVERVIEW — editorial split, not another card grid */}
-      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="cv-auto py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-x-12 gap-y-8">
           <div className="lg:col-span-4">
             <div className="lg:sticky lg:top-28 space-y-4">
@@ -213,7 +213,7 @@ export default function HomePage() {
       </section>
 
       {/* 3. INTERACTIVE SOP PROCESS SWITCHER */}
-      <section className="py-20 bg-slate-50 dark:bg-slate-900/50 border-t border-b border-slate-200 dark:border-slate-800">
+      <section className="cv-auto py-20 bg-slate-50 dark:bg-slate-900/50 border-t border-b border-slate-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="space-y-2 mb-12">
             <span className="text-xs font-bold text-blue-600 uppercase tracking-wider">
@@ -232,7 +232,7 @@ export default function HomePage() {
       </section>
 
       {/* 4. INTERACTIVE LOGISTICS UTILITY SUITE SHOWCASE */}
-      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="cv-auto py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <span className="text-xs font-bold text-blue-600 uppercase tracking-wider">
             Self-Service Decision Engines
@@ -400,7 +400,7 @@ export default function HomePage() {
       </section>
 
       {/* 5. TOP COUNTRY TRADE ROUTES GRID */}
-      <section className="py-20 bg-slate-50 dark:bg-slate-900/50 border-t border-b border-slate-200 dark:border-slate-800">
+      <section className="cv-auto py-20 bg-slate-50 dark:bg-slate-900/50 border-t border-b border-slate-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div className="space-y-2">
@@ -469,7 +469,7 @@ export default function HomePage() {
       </section>
 
       {/* 6. VERIFIED ALIBABA REVIEWS & TRACK RECORD */}
-      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="cv-auto py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16 space-y-3">
           <div className="inline-flex items-center gap-1 text-amber-500">
             {[...Array(5)].map((_, i) => (
@@ -527,7 +527,7 @@ export default function HomePage() {
       </section>
 
       {/* 7. 7 CHINESE SOURCING HUBS OVERVIEW */}
-      <section className="py-20 bg-slate-900 text-white">
+      <section className="cv-auto py-20 bg-slate-900 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12 space-y-2">
             <span className="text-xs font-bold text-blue-400 uppercase tracking-wider">
@@ -575,10 +575,12 @@ export default function HomePage() {
       </section>
 
       {/* Keyword-map H2/H3 sections and internal links (copy lives in lib/keyword-seo-content.ts). FAQs off: this page already has its own FAQ section. */}
-      <KeywordSeoContent path="/" promoteMapH1 showFaqs={false} />
+      <div className="cv-auto">
+        <KeywordSeoContent path="/" promoteMapH1 showFaqs={false} />
+      </div>
 
       {/* 8. FAQ ACCORDION */}
-      <section className="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="cv-auto py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12 space-y-3">
           <span className="text-xs font-bold text-blue-600 uppercase tracking-wider">
             Operational Encyclopedia
@@ -595,7 +597,7 @@ export default function HomePage() {
       </section>
 
       {/* 9. ABOUT US & CORPORATE CREDENTIALS */}
-      <section id="about" className="py-20 bg-slate-50 dark:bg-slate-900/60 border-t border-slate-200 dark:border-slate-800">
+      <section id="about" className="cv-auto py-20 bg-slate-50 dark:bg-slate-900/60 border-t border-slate-200 dark:border-slate-800">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
@@ -691,7 +693,7 @@ export default function HomePage() {
       </section>
 
       {/* 10. FINAL ACTION STRIP */}
-      <section className="py-16 bg-blue-600 text-white">
+      <section className="cv-auto py-16 bg-blue-600 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-6">
           <h2 className="text-3xl sm:text-4xl font-black">
             Get Your All-Inclusive Landed DDP Rate Now

@@ -20,6 +20,7 @@ import { DownloadCatalogButton } from '@/components/routes/DownloadCatalogButton
 import KeywordSeoContent from '@/components/seo/KeywordSeoContent';
 import PageGuide from '@/components/guide/PageGuide';
 import ChinaNetworkCallout from '@/components/china-network/ChinaNetworkCallout';
+import { withMetaOverride } from '@/lib/meta-overrides';
 import { getGuide } from '@/data/guides';
 import {
   getKeywordSeo,
@@ -95,7 +96,7 @@ export async function generateMetadata({ params }: RoutePageProps): Promise<Meta
   const title = `Shipping from China to ${route.name} | Sea & Air Freight`;
   const description = `Shipping from China to ${route.name} door to door${timing ? `: ${timing}` : ''}. Customs, duties & taxes included (DDP). Free quote in 2 hours.`;
 
-  return {
+  return withMetaOverride(`/routes/${route.slug}`, {
     title,
     description,
     alternates: {
@@ -122,7 +123,7 @@ export async function generateMetadata({ params }: RoutePageProps): Promise<Meta
       title,
       description,
     },
-  };
+  });
 }
 
 export default async function RoutePage({ params }: RoutePageProps) {

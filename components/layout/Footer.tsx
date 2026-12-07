@@ -34,7 +34,7 @@ export function Footer() {
   const topRoutes = TARGET_ROUTES.slice(0, 10);
 
   return (
-    <footer className="bg-slate-950 text-slate-400 text-sm border-t border-slate-800">
+    <footer className="cv-auto bg-slate-950 text-slate-400 text-sm border-t border-slate-800">
       {/* 1. TOP CTA & DISPATCH STRIP */}
       <div className="bg-slate-900/90 border-b border-slate-800 py-8 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">

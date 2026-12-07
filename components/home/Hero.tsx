@@ -2,7 +2,6 @@
 
 import { useCallback, useEffect, useState } from "react";
 import dynamic from "next/dynamic";
-import { motion } from "framer-motion";
 import { ShieldCheck, Award, ArrowUpRight, Calculator, MessageCircle } from "lucide-react";
 import { SITE_CONFIG, getWhatsAppUrl } from "@/data/siteConfig";
 import { useQuoteModal } from "@/components/quote/QuoteModalContext";
@@ -39,13 +38,9 @@ function DeferredHero3D({ onReady }: { onReady: () => void }) {
   return ready ? <HeroContainers3D onReady={onReady} /> : null;
 }
 
-// Must stay identical on server and client: swapping these props after hydration (once the
-// reduced-motion preference resolves) left the hero stuck at opacity 0 for those visitors.
-const FADE_UP = {
-  initial: { opacity: 0, y: 16 },
-  whileInView: { opacity: 1, y: 0 },
-  viewport: { once: true },
-};
+// No entrance animation on the hero: it used to start at opacity 0 and fade in after hydration,
+// which delayed Largest Contentful Paint (the hero paragraph) by ~2.5 s on mobile and pulled
+// framer-motion into the homepage bundle.
 
 // 1x1 transparent GIF: what <img> shows below lg, where the poster <source> doesn't apply.
 const BLANK_GIF = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
@@ -89,7 +84,7 @@ export function Hero() {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 lg:items-center gap-2 lg:gap-8">
-        <motion.div className="lg:col-span-7 max-w-3xl space-y-6" {...FADE_UP} transition={{ duration: reducedMotion ? 0 : 0.5 }}>
+        <div className="lg:col-span-7 max-w-3xl space-y-6">
           <div className="flex flex-wrap items-center gap-2">
             <div className="inline-flex items-center gap-1.5 rounded-full bg-blue-500/10 border border-blue-500/30 px-3 py-1 text-xs font-semibold text-blue-300">
               <ShieldCheck className="h-3.5 w-3.5 text-blue-400" />
@@ -168,13 +163,9 @@ export function Hero() {
               <div className="text-xs text-slate-400 mt-0.5">{t("hero.slaResponseTime")}</div>
             </div>
           </div>
-        </motion.div>
+        </div>
 
-        <motion.div
-          className="lg:col-span-5 relative h-72 sm:h-[400px] lg:h-[560px] -mt-4 lg:-mt-10 lg:mr-[-3rem] overflow-visible"
-          {...FADE_UP}
-          transition={{ duration: reducedMotion ? 0 : 0.7, delay: reducedMotion ? 0 : 0.12 }}
-        >
+        <div className="lg:col-span-5 relative h-72 sm:h-[400px] lg:h-[560px] -mt-4 lg:-mt-10 lg:mr-[-3rem] overflow-visible">
           {/* Multi-layer glow aura behind the containers */}
           <div className="pointer-events-none absolute inset-0 -z-10">
             {/* Outer sky-blue bloom */}
@@ -210,16 +201,12 @@ export function Hero() {
               }`}
             />
           </picture>
-        </motion.div>
+        </div>
         </div>
 
-        <motion.div
-          className="mt-8 lg:mt-16"
-          {...FADE_UP}
-          transition={{ duration: reducedMotion ? 0 : 0.5, delay: reducedMotion ? 0 : 0.15 }}
-        >
+        <div className="mt-8 lg:mt-16">
           <LiveFreightDeskBar />
-        </motion.div>
+        </div>
       </div>
     </section>
   );
