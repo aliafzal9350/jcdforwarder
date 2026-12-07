@@ -5,7 +5,7 @@ import { SITE_CONFIG } from "@/data/siteConfig";
 import { buildMetadata } from "@/lib/seo";
 
 // Bump this whenever the policy text changes.
-const LAST_UPDATED = "30 October 2026";
+const LAST_UPDATED = "7 December 2026";
 
 const { credentials, facility, contact } = SITE_CONFIG;
 
@@ -153,7 +153,14 @@ export default function PrivacyPolicyPage() {
               referring page and time. We use these logs to keep the site running, secure it and fix errors.
             </li>
             <li>
-              <strong>Cookies and similar technologies</strong>, described in section 4, including advertising cookies set by Google and its partners.
+              <strong>Website analytics:</strong> we use Google Analytics to understand how visitors use this site, for example which pages
+              are viewed, how long visits last, the type of device and browser, the approximate location (country or city, derived from your
+              IP address) and how you arrived at the site. Google Analytics does not give us your name or contact details, and we do not use
+              it to identify you. You can opt out with the{" "}
+              <ExternalLink href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out browser add-on</ExternalLink>.
+            </li>
+            <li>
+              <strong>Cookies and similar technologies</strong>, described in section 4, including analytics cookies and advertising cookies set by Google and its partners.
             </li>
           </ul>
 
@@ -171,6 +178,7 @@ export default function PrivacyPolicyPage() {
             <li>To book, ship, clear customs for and deliver your cargo, and to invoice you (legal basis: performance of our contract with you).</li>
             <li>To meet customs, tax, export-control, sanctions and anti-fraud obligations, and to keep records required by law (legal basis: legal obligation).</li>
             <li>To run, secure and improve this website (legal basis: our legitimate interests).</li>
+            <li>To measure how the website is used with Google Analytics (legal basis: your consent where required, otherwise our legitimate interests).</li>
             <li>To show advertising on this website, including personalised ads where you have agreed (legal basis: your consent where required, otherwise our legitimate interests).</li>
             <li>To send you service updates. We send marketing messages only where you have agreed or where the law allows, and you can opt out at any time.</li>
           </ul>
@@ -197,6 +205,12 @@ export default function PrivacyPolicyPage() {
                   <td className="p-3">12 months</td>
                 </tr>
                 <tr>
+                  <td className="p-3 font-mono text-xs">_ga, _ga_HNM3GQ57KS</td>
+                  <td className="p-3">Google Analytics</td>
+                  <td className="p-3">Distinguish visitors and sessions so we can count page views and see how the site is used.</td>
+                  <td className="p-3">Up to 2 years</td>
+                </tr>
+                <tr>
                   <td className="p-3 font-mono text-xs">Google advertising cookies (for example IDE, DSID, __gads, __gpi)</td>
                   <td className="p-3">Google and its advertising partners</td>
                   <td className="p-3">Serve and measure ads, limit how often you see an ad, prevent fraud and, with your consent, personalise ads.</td>
@@ -212,8 +226,8 @@ export default function PrivacyPolicyPage() {
             </table>
           </div>
           <p>
-            If you are in the European Economic Area, the United Kingdom or Switzerland, we ask for your consent before advertising cookies
-            are used. You can change your choice at any time with the &quot;Privacy and cookie settings&quot; link at the bottom of every page.
+            If you are in the European Economic Area, the United Kingdom or Switzerland, analytics and advertising cookies are off by default
+            and are only used after you consent. You can change your choice at any time with the &quot;Privacy and cookie settings&quot; link at the bottom of every page.
             You can also block or delete cookies in your browser settings. If you do, some features may not work and ads will be less relevant.
           </p>
         </Section>
@@ -258,6 +272,7 @@ export default function PrivacyPolicyPage() {
             <li><strong>Logistics partners:</strong> airlines, shipping lines, railway operators, trucking and courier companies, warehouses, destination agents and Amazon fulfilment centres that handle your cargo.</li>
             <li><strong>Customs brokers and government authorities:</strong> Chinese export customs, destination customs and tax authorities, as required to clear and deliver your shipment.</li>
             <li><strong>Service providers:</strong> our chat assistant provider (Groq, Inc.), email and messaging providers (including WhatsApp, operated by Meta), web hosting, and payment and banking providers, who process information for us.</li>
+            <li><strong>Analytics provider:</strong> Google, which provides Google Analytics and processes usage data for us.</li>
             <li><strong>Advertising partners:</strong> Google and its certified partners, as described in section 5.</li>
             <li><strong>Others when required:</strong> courts, regulators or law enforcement where the law requires it, or to protect our rights, our customers or the public.</li>
             <li><strong>A buyer of our business</strong>, if we are involved in a merger or sale, subject to this policy.</li>
@@ -272,7 +287,8 @@ export default function PrivacyPolicyPage() {
         <Section id="transfers" title="7. International transfers">
           <p>
             We are based in the People&apos;s Republic of China, and our staff, systems and records are located there. Chat messages are
-            processed by our chat assistant provider in the United States. International shipping also means your information is sent to the
+            processed by our chat assistant provider in the United States, and website analytics and advertising data by Google, which
+            may process it in the United States and other countries. International shipping also means your information is sent to the
             countries your cargo passes through or is delivered to. Where the law requires it, for example under the EU and UK GDPR or
             China&apos;s Personal Information Protection Law, we use appropriate safeguards for these transfers, such as the transfer being
             necessary to perform your shipping contract, or standard contractual clauses.
@@ -285,6 +301,7 @@ export default function PrivacyPolicyPage() {
             <li>Shipment, customs, invoice and accounting records: for the periods required by Chinese customs, tax and accounting laws, and as long as needed to handle claims or disputes.</li>
             <li>Chat conversations: not stored by us after the reply is sent.</li>
             <li>Server logs: up to 12 months.</li>
+            <li>Google Analytics data: up to 14 months, then deleted automatically by Google.</li>
             <li>Cookies: as shown in the table in section 4.</li>
           </ul>
         </Section>

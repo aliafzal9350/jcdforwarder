@@ -13,6 +13,7 @@ import { SupportChatWidget } from "@/components/chat/SupportChatWidgetLazy";
 import { ActivityToast } from "@/components/activity/ActivityToastLazy";
 import { JsonLd, createOrganizationSchema, createWebsiteSchema } from "@/components/seo/JsonLd";
 import { ADSENSE_CLIENT } from "@/lib/adsense";
+import { GA_BOOTSTRAP, GA_MEASUREMENT_ID } from "@/lib/analytics";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -87,6 +88,12 @@ export default function RootLayout({
           </QuoteModalProvider>
         </LanguageProvider>
       </body>
+      {/* Google Analytics 4: consent defaults + config first, then gtag.js once the page is idle
+          (keeps it out of the load window PageSpeed measures). */}
+      <Script id="ga4-bootstrap" strategy="afterInteractive">
+        {GA_BOOTSTRAP}
+      </Script>
+      <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_MEASUREMENT_ID}`} strategy="lazyOnload" />
       {/* AdSense + Google's consent message (Privacy & messaging), which the footer's cookie-settings button reopens. */}
       {ADSENSE_CLIENT && (
         <Script
