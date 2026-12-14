@@ -3,9 +3,10 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import { SITE_CONFIG } from "@/data/siteConfig";
 import { buildMetadata } from "@/lib/seo";
+import { CLARITY_PROJECT_ID } from "@/lib/clarity";
 
 // Bump this whenever the policy text changes.
-const LAST_UPDATED = "7 December 2026";
+const LAST_UPDATED = CLARITY_PROJECT_ID ? "14 December 2026" : "7 December 2026";
 
 const { credentials, facility, contact } = SITE_CONFIG;
 
@@ -159,6 +160,14 @@ export default function PrivacyPolicyPage() {
               it to identify you. You can opt out with the{" "}
               <ExternalLink href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out browser add-on</ExternalLink>.
             </li>
+            {CLARITY_PROJECT_ID && (
+              <li>
+                <strong>Microsoft Clarity:</strong> we use heatmaps and session recordings to see how visitors interact with the site.
+                Clarity records activity such as clicks, scrolling and navigation. We mask content in our contact and quote forms,
+                support chat, shipment tracking and document generators. See the{" "}
+                <ExternalLink href="https://privacy.microsoft.com/privacystatement">Microsoft Privacy Statement</ExternalLink>.
+              </li>
+            )}
             <li>
               <strong>Cookies and similar technologies</strong>, described in section 4, including analytics cookies and advertising cookies set by Google and its partners.
             </li>
@@ -210,6 +219,14 @@ export default function PrivacyPolicyPage() {
                   <td className="p-3">Distinguish visitors and sessions so we can count page views and see how the site is used.</td>
                   <td className="p-3">Up to 2 years</td>
                 </tr>
+                {CLARITY_PROJECT_ID && (
+                  <tr>
+                    <td className="p-3 font-mono text-xs">_clck, _clsk</td>
+                    <td className="p-3">Microsoft Clarity</td>
+                    <td className="p-3">Recognise return visits and connect page views into a session, subject to your cookie settings.</td>
+                    <td className="p-3">Up to 1 year</td>
+                  </tr>
+                )}
                 <tr>
                   <td className="p-3 font-mono text-xs">Google advertising cookies (for example IDE, DSID, __gads, __gpi)</td>
                   <td className="p-3">Google and its advertising partners</td>
@@ -272,7 +289,10 @@ export default function PrivacyPolicyPage() {
             <li><strong>Logistics partners:</strong> airlines, shipping lines, railway operators, trucking and courier companies, warehouses, destination agents and Amazon fulfilment centres that handle your cargo.</li>
             <li><strong>Customs brokers and government authorities:</strong> Chinese export customs, destination customs and tax authorities, as required to clear and deliver your shipment.</li>
             <li><strong>Service providers:</strong> our chat assistant provider (Groq, Inc.), email and messaging providers (including WhatsApp, operated by Meta), web hosting, and payment and banking providers, who process information for us.</li>
-            <li><strong>Analytics provider:</strong> Google, which provides Google Analytics and processes usage data for us.</li>
+            <li>
+              <strong>Analytics {CLARITY_PROJECT_ID ? "providers" : "provider"}:</strong> Google provides Google Analytics.
+              {CLARITY_PROJECT_ID && " Microsoft provides Clarity heatmaps and session recordings."}
+            </li>
             <li><strong>Advertising partners:</strong> Google and its certified partners, as described in section 5.</li>
             <li><strong>Others when required:</strong> courts, regulators or law enforcement where the law requires it, or to protect our rights, our customers or the public.</li>
             <li><strong>A buyer of our business</strong>, if we are involved in a merger or sale, subject to this policy.</li>
@@ -302,6 +322,9 @@ export default function PrivacyPolicyPage() {
             <li>Chat conversations: not stored by us after the reply is sent.</li>
             <li>Server logs: up to 12 months.</li>
             <li>Google Analytics data: up to 14 months, then deleted automatically by Google.</li>
+            {CLARITY_PROJECT_ID && (
+              <li>Microsoft Clarity data: recordings are generally kept for 30 days. Heatmap data and some recordings may be kept for up to 9 months.</li>
+            )}
             <li>Cookies: as shown in the table in section 4.</li>
           </ul>
         </Section>

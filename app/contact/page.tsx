@@ -211,7 +211,7 @@ Please confirm current all-inclusive DDP freight rate and vessel/flight cut-off 
                 </p>
               </div>
 
-              <form className="space-y-4 text-xs">
+              <form className="space-y-4 text-xs" data-clarity-mask="true">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="font-semibold text-slate-700 dark:text-slate-300 block mb-1">

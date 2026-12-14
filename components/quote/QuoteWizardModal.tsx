@@ -158,6 +158,7 @@ Please dispatch the current all-in door-to-door DDP rate, flight/vessel schedule
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-slate-950/70 p-4 backdrop-blur-sm animate-in fade-in duration-200">
       <div
         className="relative w-full max-w-3xl max-h-[92vh] flex flex-col rounded-2xl bg-white dark:bg-slate-900 shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden"
+        data-clarity-mask="true"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Header with NVOCC Trust Bar */}

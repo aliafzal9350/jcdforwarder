@@ -355,6 +355,7 @@ export function SupportChatWidget() {
         <div
           role="dialog"
           aria-label="JCD Freight Advisory Chat"
+          data-clarity-mask="true"
           className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 w-[95vw] sm:w-[460px] h-[640px] max-h-[88vh] bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl shadow-2xl flex flex-col overflow-hidden animate-in fade-in slide-in-from-bottom-5 duration-200"
         >
           {/* HEADER */}

@@ -411,7 +411,7 @@ Prepared via JCD Forwarder (https://jcdforwarder.com/tools/proforma-invoice-gene
   }, [templateFilter]);
 
   return (
-    <div className="min-h-screen bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+    <div className="min-h-screen bg-[#F8FAFC] dark:bg-slate-950 text-slate-900 dark:text-slate-100" data-clarity-mask="true">
       {/* 1. HERO HEADER (Matching DDPChain screenshot 3) */}
       <section className="relative overflow-hidden bg-gradient-to-b from-[#081B38] via-[#0C244C] to-[#081B38] text-white pt-10 pb-12 print:hidden">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />

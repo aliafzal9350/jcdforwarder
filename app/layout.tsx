@@ -12,7 +12,9 @@ import { Footer } from "@/components/layout/Footer";
 import { SupportChatWidget } from "@/components/chat/SupportChatWidgetLazy";
 import { ActivityToast } from "@/components/activity/ActivityToastLazy";
 import { JsonLd, createOrganizationSchema, createWebsiteSchema } from "@/components/seo/JsonLd";
+import { MicrosoftClarity } from "@/components/analytics/MicrosoftClarity";
 import { ADSENSE_CLIENT } from "@/lib/adsense";
+import { CLARITY_PROJECT_ID } from "@/lib/clarity";
 import { GA_BOOTSTRAP, GA_MEASUREMENT_ID } from "@/lib/analytics";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans" });
@@ -77,6 +79,7 @@ export default function RootLayout({
       <body className="min-h-full flex flex-col bg-white dark:bg-slate-950 text-slate-900 dark:text-slate-100">
         <JsonLd schema={createOrganizationSchema()} />
         <JsonLd schema={createWebsiteSchema()} />
+        {CLARITY_PROJECT_ID && <MicrosoftClarity projectId={CLARITY_PROJECT_ID} />}
         <LanguageProvider>
           <QuoteModalProvider>
             <Navbar />
